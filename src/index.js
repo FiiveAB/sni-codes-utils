@@ -5,17 +5,17 @@ const fuse = createFuseInstance(sniCodes);
 
 // Cache for search results
 const searchCache = new Map();
-const keywordIndex = {};
+const keywordIndex = new Map();
 
 // Build an index for faster keyword searches
 function buildKeywordIndex() {
     sniCodes.forEach(sni => {
-        const words = sni.description.toLowerCase().split(' ');
+        const words = new Set(sni.description.toLowerCase().split(' '));
         words.forEach(word => {
-            if (!keywordIndex[word]) {
-                keywordIndex[word] = [];
+            if (!keywordIndex.has(word)) {
+                keywordIndex.set(word, []);
             }
-            keywordIndex[word].push(sni);
+            keywordIndex.get(word).push(sni);
         });
     });
 }
@@ -25,7 +25,7 @@ buildKeywordIndex();
 
 function searchWithIndex(keyword) {
     const lowerKeyword = keyword.trim().toLowerCase();
-    return keywordIndex[lowerKeyword] || [];
+    return keywordIndex.get(lowerKeyword) || [];
 }
 
 function validateSniCode(code) {
