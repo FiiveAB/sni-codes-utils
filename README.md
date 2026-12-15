@@ -41,7 +41,7 @@ const {
 
 ### Choose SNI Version
 
-All functions take an optional second argument with the SNI version, `'2007'` or `'2025'`. The default is `'2007'`.
+All functions take an optional second argument with the SNI version, `'2007'` or `'2025'`. The default is `'2007'`. An unknown version throws an error.
 
 ```jsx
 validateSniCode('62100', { version: '2025' }); // true
@@ -75,14 +75,14 @@ console.log(isValid); // true if valid, false otherwise
 Search for SNI codes using a keyword. This uses an optimized keyword index and falls back to fuzzy search if necessary:
 
 ```jsx
-const results = searchSniCodes('data');
+const results = searchSniCodes('datorer');
 console.log(results);
 /*
 [
   {
-    code: '62010',
-    description: 'Dataprogrammering',
-    relevance: '99.90' // Relevance score based on search
+    code: '26200',
+    description: 'Tillverkning av datorer och kringutrustning',
+    relevance: '100' // '100' for a whole-word match, lower for fuzzy matches
   },
   ...
 ]
@@ -106,15 +106,15 @@ console.log(details);
 
 ### Autocomplete
 
-Use the `autocomplete` function to provide real-time suggestions as the user types:
+Use the `autocomplete` function to get up to five descriptions that contain the given word. It matches whole words only:
 
 ```jsx
-const suggestions = autocomplete('data');
+const suggestions = autocomplete('datorer');
 console.log(suggestions);
 /*
 [
-  'Dataprogrammering',
-  'Datakonsultverksamhet',
+  'Tillverkning av datorer och kringutrustning',
+  'Tillverkning av kontorsmaskiner och kontorsutrustning (utom datorer och kringutrustning)',
   ...
 ]
 */
@@ -126,7 +126,7 @@ You can also use the debounced version of `autocomplete` to handle rapid user in
 
 ```jsx
 
-debouncedAutocomplete('data');
+debouncedAutocomplete('datorer');
 ```
 
 ## Example
@@ -146,7 +146,7 @@ const {
 console.log(validateSniCode('62010')); // true
 
 // Search for SNI codes with keyword
-const searchResults = searchSniCodes('software');
+const searchResults = searchSniCodes('programvara');
 console.log(searchResults);
 
 // Get details of a specific SNI code
@@ -154,7 +154,7 @@ const details = getSniCodeDetails('62010');
 console.log(details);
 
 // Get autocomplete suggestions
-const suggestions = autocomplete('data');
+const suggestions = autocomplete('datorer');
 console.log(suggestions);
 ```
 
