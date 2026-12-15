@@ -10,6 +10,7 @@ The package also includes support for debounced autocomplete.
 
 ## Features
 
+- **SNI 2007 and SNI 2025**: Choose which version of the standard to use.
 - **Validate SNI Codes**: Easily check if an SNI code is valid.
 - **Fast Search**: Search through SNI codes using an optimized keyword index.
 - **Fuzzy Search**: When no exact match is found, Fuse.js provides a fuzzy search fallback.
@@ -38,6 +39,28 @@ const {
 } = require('sni-codes-utils');
 ```
 
+### Choose SNI Version
+
+All functions take an optional second argument with the SNI version, `'2007'` or `'2025'`. The default is `'2007'`. An unknown version throws an error.
+
+```jsx
+validateSniCode('62100', { version: '2025' }); // true
+getSniCodeDetails('62100', { version: '2025' });
+// { code: '62100', description: 'Dataprogrammering' }
+
+searchSniCodes('dataprogrammering', { version: '2025' });
+autocomplete('dataprogrammering', { version: '2025' });
+```
+
+SNI 2025 has applied since 8 December 2025, while official statistics move over gradually. The same code can mean different things in the two versions, so make sure the version matches your data:
+
+```jsx
+getSniCodeDetails('20510').description; // 'Sprängämnestillverkning'
+getSniCodeDetails('20510', { version: '2025' }).description; // 'Tillverkning av flytande biobränslen'
+```
+
+The codes come from [Statistics Sweden (SCB)](https://www.scb.se/sni2025).
+
 ### Validate SNI Code
 
 To check if a given SNI code exists:
@@ -52,14 +75,14 @@ console.log(isValid); // true if valid, false otherwise
 Search for SNI codes using a keyword. This uses an optimized keyword index and falls back to fuzzy search if necessary:
 
 ```jsx
-const results = searchSniCodes('data');
+const results = searchSniCodes('datorer');
 console.log(results);
 /*
 [
   {
-    code: '62010',
-    description: 'Dataprogrammering',
-    relevance: '99.90' // Relevance score based on search
+    code: '26200',
+    description: 'Tillverkning av datorer och kringutrustning',
+    relevance: '100' // '100' for a whole-word match, lower for fuzzy matches
   },
   ...
 ]
@@ -83,15 +106,15 @@ console.log(details);
 
 ### Autocomplete
 
-Use the `autocomplete` function to provide real-time suggestions as the user types:
+Use the `autocomplete` function to get up to five descriptions that contain the given word. It matches whole words only:
 
 ```jsx
-const suggestions = autocomplete('data');
+const suggestions = autocomplete('datorer');
 console.log(suggestions);
 /*
 [
-  'Dataprogrammering',
-  'Datakonsultverksamhet',
+  'Tillverkning av datorer och kringutrustning',
+  'Tillverkning av kontorsmaskiner och kontorsutrustning (utom datorer och kringutrustning)',
   ...
 ]
 */
@@ -103,7 +126,7 @@ You can also use the debounced version of `autocomplete` to handle rapid user in
 
 ```jsx
 
-debouncedAutocomplete('data');
+debouncedAutocomplete('datorer');
 ```
 
 ## Example
@@ -123,7 +146,7 @@ const {
 console.log(validateSniCode('62010')); // true
 
 // Search for SNI codes with keyword
-const searchResults = searchSniCodes('software');
+const searchResults = searchSniCodes('programvara');
 console.log(searchResults);
 
 // Get details of a specific SNI code
@@ -131,7 +154,7 @@ const details = getSniCodeDetails('62010');
 console.log(details);
 
 // Get autocomplete suggestions
-const suggestions = autocomplete('data');
+const suggestions = autocomplete('datorer');
 console.log(suggestions);
 ```
 

@@ -1,0 +1,3342 @@
+[
+  {
+    "code": "01110",
+    "description": "Odling av spannmål (utom ris), baljväxter och oljeväxter"
+  },
+  {
+    "code": "01120",
+    "description": "Odling av ris"
+  },
+  {
+    "code": "01131",
+    "description": "Potatisodling"
+  },
+  {
+    "code": "01132",
+    "description": "Sockerbetsodling"
+  },
+  {
+    "code": "01133",
+    "description": "Odling av grönsaker (köksväxter) på friland"
+  },
+  {
+    "code": "01134",
+    "description": "Odling av grönsaker (köksväxter) i växthus"
+  },
+  {
+    "code": "01135",
+    "description": "Svampodling m.m."
+  },
+  {
+    "code": "01140",
+    "description": "Odling av sockerrör"
+  },
+  {
+    "code": "01150",
+    "description": "Odling av tobak"
+  },
+  {
+    "code": "01160",
+    "description": "Odling av fiberväxter"
+  },
+  {
+    "code": "01191",
+    "description": "Odling av prydnadsväxter i växthus"
+  },
+  {
+    "code": "01199",
+    "description": "Odling av övriga ett- och tvååriga växter"
+  },
+  {
+    "code": "01210",
+    "description": "Odling av druvor"
+  },
+  {
+    "code": "01220",
+    "description": "Odling av tropiska och subtropiska frukter"
+  },
+  {
+    "code": "01230",
+    "description": "Odling av citrusfrukter"
+  },
+  {
+    "code": "01240",
+    "description": "Odling av kärnfrukter och stenfrukter"
+  },
+  {
+    "code": "01250",
+    "description": "Odling av andra frukter, bär samt nötter"
+  },
+  {
+    "code": "01260",
+    "description": "Odling av oljehaltiga frukter"
+  },
+  {
+    "code": "01270",
+    "description": "Odling av växter för dryckesframställning"
+  },
+  {
+    "code": "01280",
+    "description": "Odling av kryddväxter, drog- och medicinalväxter"
+  },
+  {
+    "code": "01290",
+    "description": "Odling av andra fleråriga växter"
+  },
+  {
+    "code": "01301",
+    "description": "Odling av plantskoleväxter i växthus"
+  },
+  {
+    "code": "01302",
+    "description": "Odling av plantskoleväxter m.m. på friland"
+  },
+  {
+    "code": "01410",
+    "description": "Mjölkproduktion och uppfödning av nötkreatur av mjölkras"
+  },
+  {
+    "code": "01420",
+    "description": "Uppfödning av andra nötkreatur och bufflar"
+  },
+  {
+    "code": "01430",
+    "description": "Uppfödning av hästar och andra hästdjur"
+  },
+  {
+    "code": "01440",
+    "description": "Uppfödning av kameler och kameldjur"
+  },
+  {
+    "code": "01450",
+    "description": "Uppfödning av får och getter"
+  },
+  {
+    "code": "01461",
+    "description": "Uppfödning av smågrisar"
+  },
+  {
+    "code": "01462",
+    "description": "Uppfödning av slaktsvin"
+  },
+  {
+    "code": "01471",
+    "description": "Äggproduktion (för försäljning)"
+  },
+  {
+    "code": "01472",
+    "description": "Uppfödning av fjäderfä, ej äggproduktion"
+  },
+  {
+    "code": "01481",
+    "description": "Renskötsel"
+  },
+  {
+    "code": "01482",
+    "description": "Uppfödning av sällskapsdjur"
+  },
+  {
+    "code": "01489",
+    "description": "Övrig uppfödning av andra djur"
+  },
+  {
+    "code": "01500",
+    "description": "Blandat jordbruk"
+  },
+  {
+    "code": "01610",
+    "description": "Stödverksamhet avseende växtodling"
+  },
+  {
+    "code": "01620",
+    "description": "Stödverksamhet avseende husdjursskötsel"
+  },
+  {
+    "code": "01630",
+    "description": "Bearbetning av skördade växter och utsäde"
+  },
+  {
+    "code": "01700",
+    "description": "Jakt och stödverksamhet i anslutning härtill"
+  },
+  {
+    "code": "02101",
+    "description": "Skogsförvaltning"
+  },
+  {
+    "code": "02102",
+    "description": "Skogsskötsel"
+  },
+  {
+    "code": "02109",
+    "description": "Övrig skoglig verksamhet"
+  },
+  {
+    "code": "02200",
+    "description": "Drivning"
+  },
+  {
+    "code": "02300",
+    "description": "Insamling av annat vilt växande skogsmaterial än trä"
+  },
+  {
+    "code": "02400",
+    "description": "Stödverksamhet avseende skogsbruk"
+  },
+  {
+    "code": "03111",
+    "description": "Trålfiske i saltvatten"
+  },
+  {
+    "code": "03119",
+    "description": "Övrigt saltvattensfiske"
+  },
+  {
+    "code": "03120",
+    "description": "Sötvattensfiske"
+  },
+  {
+    "code": "03210",
+    "description": "Vattenbruk i saltvatten"
+  },
+  {
+    "code": "03220",
+    "description": "Vattenbruk i sötvatten"
+  },
+  {
+    "code": "03300",
+    "description": "Stödverksamhet avseende fiske och vattenbruk"
+  },
+  {
+    "code": "05100",
+    "description": "Stenkolsutvinning"
+  },
+  {
+    "code": "05200",
+    "description": "Brunkolsutvinning"
+  },
+  {
+    "code": "06100",
+    "description": "Utvinning av råpetroleum"
+  },
+  {
+    "code": "06200",
+    "description": "Utvinning av naturgas"
+  },
+  {
+    "code": "07100",
+    "description": "Järnmalmsutvinning"
+  },
+  {
+    "code": "07210",
+    "description": "Utvinning av uran- och toriummalm"
+  },
+  {
+    "code": "07290",
+    "description": "Utvinning av annan malm"
+  },
+  {
+    "code": "08110",
+    "description": "Brytning av natursten, kalk- och gipssten, skiffer eller annan sten"
+  },
+  {
+    "code": "08120",
+    "description": "Utvinning av sand, grus och berg samt utvinning av lera och kaolin"
+  },
+  {
+    "code": "08910",
+    "description": "Utvinning av kemiska mineral"
+  },
+  {
+    "code": "08920",
+    "description": "Torvutvinning"
+  },
+  {
+    "code": "08930",
+    "description": "Saltutvinning"
+  },
+  {
+    "code": "08990",
+    "description": "Diverse övrig utvinning av mineral"
+  },
+  {
+    "code": "09100",
+    "description": "Stödverksamhet avseende råpetroleum- och naturgasutvinning"
+  },
+  {
+    "code": "09900",
+    "description": "Stödverksamhet avseende annan utvinning"
+  },
+  {
+    "code": "10111",
+    "description": "Kreatursslakt"
+  },
+  {
+    "code": "10112",
+    "description": "Styckning av kött"
+  },
+  {
+    "code": "10120",
+    "description": "Beredning och hållbarhetsbehandling av fjäderfäkött"
+  },
+  {
+    "code": "10130",
+    "description": "Charkuteri- och annan köttvarutillverkning"
+  },
+  {
+    "code": "10200",
+    "description": "Beredning och hållbarhetsbehandling av fisk samt skal- och blötdjur"
+  },
+  {
+    "code": "10310",
+    "description": "Beredning och hållbarhetsbehandling av potatis"
+  },
+  {
+    "code": "10320",
+    "description": "Juice- och safttillverkning"
+  },
+  {
+    "code": "10390",
+    "description": "Annan beredning och hållbarhetsbehandling av frukt, bär och grönsaker"
+  },
+  {
+    "code": "10410",
+    "description": "Framställning av vegetabiliska och animaliska oljor och fetter"
+  },
+  {
+    "code": "10420",
+    "description": "Matfettstillverkning"
+  },
+  {
+    "code": "10511",
+    "description": "Osttillverkning"
+  },
+  {
+    "code": "10519",
+    "description": "Annan mejerivarutillverkning"
+  },
+  {
+    "code": "10520",
+    "description": "Tillverkning av glassvaror"
+  },
+  {
+    "code": "10611",
+    "description": "Mjöltillverkning"
+  },
+  {
+    "code": "10612",
+    "description": "Tillverkning av frukostflingor, mixer och andra livsmedelsberedningar av kvarnprodukter"
+  },
+  {
+    "code": "10620",
+    "description": "Stärkelsetillverkning"
+  },
+  {
+    "code": "10710",
+    "description": "Tillverkning av mjukt matbröd och färska bakverk"
+  },
+  {
+    "code": "10721",
+    "description": "Knäckebrödstillverkning"
+  },
+  {
+    "code": "10722",
+    "description": "Tillverkning av kex och konserverade bakverk"
+  },
+  {
+    "code": "10730",
+    "description": "Tillverkning av mjölprodukter"
+  },
+  {
+    "code": "10810",
+    "description": "Sockertillverkning"
+  },
+  {
+    "code": "10820",
+    "description": "Tillverkning av kakao, choklad- och sockerkonfektyrer"
+  },
+  {
+    "code": "10830",
+    "description": "Framställning av te och kaffe"
+  },
+  {
+    "code": "10840",
+    "description": "Tillverkning av kryddor och andra smaksättare"
+  },
+  {
+    "code": "10850",
+    "description": "Tillverkning av lagad mat och färdigrätter"
+  },
+  {
+    "code": "10860",
+    "description": "Tillverkning av homogeniserade livsmedelsberedningar inklusive dietmat"
+  },
+  {
+    "code": "10890",
+    "description": "Framställning av diverse övriga livsmedel"
+  },
+  {
+    "code": "10910",
+    "description": "Framställning av beredda fodermedel"
+  },
+  {
+    "code": "10920",
+    "description": "Framställning av mat till sällskapsdjur"
+  },
+  {
+    "code": "11010",
+    "description": "Destillering, rening och tillblandning av spritdrycker"
+  },
+  {
+    "code": "11020",
+    "description": "Framställning av vin från druvor"
+  },
+  {
+    "code": "11030",
+    "description": "Framställning av cider och andra jästa drycker av frukt"
+  },
+  {
+    "code": "11040",
+    "description": "Framställning av andra icke-destillerade jästa drycker"
+  },
+  {
+    "code": "11050",
+    "description": "Framställning av öl"
+  },
+  {
+    "code": "11060",
+    "description": "Framställning av malt"
+  },
+  {
+    "code": "11070",
+    "description": "Framställning av läskedrycker, mineralvatten och annat vatten på flaska"
+  },
+  {
+    "code": "12000",
+    "description": "Tobaksvarutillverkning"
+  },
+  {
+    "code": "13100",
+    "description": "Garntillverkning"
+  },
+  {
+    "code": "13200",
+    "description": "Vävnadstillverkning"
+  },
+  {
+    "code": "13300",
+    "description": "Blekning, färgning och annan textilberedning"
+  },
+  {
+    "code": "13910",
+    "description": "Tillverkning av trikåväv"
+  },
+  {
+    "code": "13920",
+    "description": "Tillverkning av hushållstextilier och andra sydda inredningsartiklar"
+  },
+  {
+    "code": "13930",
+    "description": "Tillverkning av mattor"
+  },
+  {
+    "code": "13940",
+    "description": "Tågvirkes- och bindgarnstillverkning"
+  },
+  {
+    "code": "13950",
+    "description": "Tillverkning av bondad duk och varor av bondad duk"
+  },
+  {
+    "code": "13960",
+    "description": "Tillverkning av andra tekniska textilier och industritextilier"
+  },
+  {
+    "code": "13990",
+    "description": "Övrig textilietillverkning"
+  },
+  {
+    "code": "14100",
+    "description": "Tillverkning av trikåvaror"
+  },
+  {
+    "code": "14210",
+    "description": "Tillverkning av gång- och ytterkläder"
+  },
+  {
+    "code": "14220",
+    "description": "Tillverkning av underkläder, skjortor och blusar"
+  },
+  {
+    "code": "14230",
+    "description": "Tillverkning av arbets-, skydds- och överdragskläder"
+  },
+  {
+    "code": "14240",
+    "description": "Tillverkning av läder- och skinnkläder samt pälsvaror"
+  },
+  {
+    "code": "14290",
+    "description": "Tillverkning av diverse övriga beklädnadsvaror och tillbehör"
+  },
+  {
+    "code": "15110",
+    "description": "Garvning och annan beredning av läder-, skinn- och pälsvaror"
+  },
+  {
+    "code": "15120",
+    "description": "Tillverkning av reseffekter, handväskor, sadel- och seldon oavsett material"
+  },
+  {
+    "code": "15200",
+    "description": "Tillverkning av skodon"
+  },
+  {
+    "code": "16111",
+    "description": "Sågning av trä"
+  },
+  {
+    "code": "16112",
+    "description": "Hyvling av trä"
+  },
+  {
+    "code": "16120",
+    "description": "Bearbetning och slutbehandling av trä"
+  },
+  {
+    "code": "16210",
+    "description": "Tillverkning av fanér och träbaserade skivor"
+  },
+  {
+    "code": "16220",
+    "description": "Tillverkning av sammansatta parkettgolv"
+  },
+  {
+    "code": "16231",
+    "description": "Tillverkning av monteringsfärdiga trähus"
+  },
+  {
+    "code": "16239",
+    "description": "Tillverkning av övriga byggnads- och inredningssnickerier"
+  },
+  {
+    "code": "16240",
+    "description": "Träförpackningstillverkning"
+  },
+  {
+    "code": "16250",
+    "description": "Tillverkning av dörrar och fönster av trä"
+  },
+  {
+    "code": "16260",
+    "description": "Tillverkning av fasta bränslen av vegetabilisk biomassa"
+  },
+  {
+    "code": "16270",
+    "description": "Slutbehandling av varor av trä"
+  },
+  {
+    "code": "16281",
+    "description": "Övrig trävarutillverkning"
+  },
+  {
+    "code": "16282",
+    "description": "Tillverkning av varor av kork, halm, rotting o.d."
+  },
+  {
+    "code": "17110",
+    "description": "Massatillverkning"
+  },
+  {
+    "code": "17121",
+    "description": "Tillverkning av tidnings- och journalpapper samt tryckpapper"
+  },
+  {
+    "code": "17122",
+    "description": "Tillverkning av kraftpapper och kraftpapp"
+  },
+  {
+    "code": "17129",
+    "description": "Övrig tillverkning av papper och papp"
+  },
+  {
+    "code": "17211",
+    "description": "Tillverkning av wellpapp och wellpappförpackningar"
+  },
+  {
+    "code": "17219",
+    "description": "Övrig tillverkning av pappers- och pappförpackningar"
+  },
+  {
+    "code": "17220",
+    "description": "Tillverkning av hushålls- och hygienartiklar av papper"
+  },
+  {
+    "code": "17230",
+    "description": "Tillverkning av skrivpapper, kuvert o.d."
+  },
+  {
+    "code": "17240",
+    "description": "Tapettillverkning"
+  },
+  {
+    "code": "17250",
+    "description": "Tillverkning av andra pappers- och pappvaror"
+  },
+  {
+    "code": "18110",
+    "description": "Tryckning av dagstidningar"
+  },
+  {
+    "code": "18121",
+    "description": "Tryckning av tidskrifter"
+  },
+  {
+    "code": "18122",
+    "description": "Tryckning av böcker och övriga trycksaker"
+  },
+  {
+    "code": "18130",
+    "description": "Grafiska tjänster före tryckning (prepress/premedia)"
+  },
+  {
+    "code": "18140",
+    "description": "Bokbindning och annan verksamhet avseende tryckning"
+  },
+  {
+    "code": "18200",
+    "description": "Reproduktion av inspelningar"
+  },
+  {
+    "code": "19100",
+    "description": "Tillverkning av stenkolsprodukter"
+  },
+  {
+    "code": "19200",
+    "description": "Tillverkning av raffinerade petroleumprodukter och fossila bränsleprodukter"
+  },
+  {
+    "code": "20110",
+    "description": "Industrigasframställning"
+  },
+  {
+    "code": "20120",
+    "description": "Tillverkning av färgämnen"
+  },
+  {
+    "code": "20130",
+    "description": "Tillverkning av andra oorganiska baskemikalier"
+  },
+  {
+    "code": "20140",
+    "description": "Tillverkning av andra organiska baskemikalier"
+  },
+  {
+    "code": "20150",
+    "description": "Tillverkning av gödselmedel och kväveprodukter"
+  },
+  {
+    "code": "20160",
+    "description": "Basplastframställning"
+  },
+  {
+    "code": "20170",
+    "description": "Tillverkning av syntetiskt basgummi"
+  },
+  {
+    "code": "20200",
+    "description": "Tillverkning av bekämpningsmedel, desinfektionsmedel och andra lantbrukskemiska produkter"
+  },
+  {
+    "code": "20300",
+    "description": "Tillverkning av färg, lack, tryckfärg m.m."
+  },
+  {
+    "code": "20410",
+    "description": "Tillverkning av tvål, såpa, tvättmedel och polermedel"
+  },
+  {
+    "code": "20420",
+    "description": "Tillverkning av parfym och toalettartiklar"
+  },
+  {
+    "code": "20510",
+    "description": "Tillverkning av flytande biobränslen"
+  },
+  {
+    "code": "20591",
+    "description": "Sprängämnestillverkning"
+  },
+  {
+    "code": "20592",
+    "description": "Tillverkning av lim"
+  },
+  {
+    "code": "20593",
+    "description": "Tillverkning av eteriska oljor"
+  },
+  {
+    "code": "20599",
+    "description": "Tillverkning av övriga kemiska produkter"
+  },
+  {
+    "code": "20600",
+    "description": "Konstfibertillverkning"
+  },
+  {
+    "code": "21100",
+    "description": "Tillverkning av farmaceutiska basprodukter"
+  },
+  {
+    "code": "21200",
+    "description": "Tillverkning av läkemedel"
+  },
+  {
+    "code": "22110",
+    "description": "Tillverkning och regummering av däck, tillverkning av slangar"
+  },
+  {
+    "code": "22120",
+    "description": "Annan gummivarutillverkning"
+  },
+  {
+    "code": "22210",
+    "description": "Tillverkning av plasthalvfabrikat"
+  },
+  {
+    "code": "22220",
+    "description": "Plastförpackningstillverkning"
+  },
+  {
+    "code": "22230",
+    "description": "Tillverkning av dörrar och fönster av plast"
+  },
+  {
+    "code": "22240",
+    "description": "Byggplastvarutillverkning"
+  },
+  {
+    "code": "22250",
+    "description": "Bearbetning och slutbehandling av plastvaror"
+  },
+  {
+    "code": "22260",
+    "description": "Annan plastvarutillverkning"
+  },
+  {
+    "code": "23110",
+    "description": "Tillverkning av planglas"
+  },
+  {
+    "code": "23120",
+    "description": "Bearbetning av planglas"
+  },
+  {
+    "code": "23130",
+    "description": "Tillverkning av buteljer, glasförpackningar och husgeråd av glas"
+  },
+  {
+    "code": "23140",
+    "description": "Tillverkning av glasfiber"
+  },
+  {
+    "code": "23150",
+    "description": "Tillverkning av andra glasvaror inklusive tekniska glasvaror"
+  },
+  {
+    "code": "23200",
+    "description": "Tillverkning av eldfasta produkter"
+  },
+  {
+    "code": "23310",
+    "description": "Tillverkning av keramiska golv- och väggplattor"
+  },
+  {
+    "code": "23320",
+    "description": "Tillverkning av murtegel, takpannor och andra byggvaror av tegel"
+  },
+  {
+    "code": "23410",
+    "description": "Tillverkning av keramiska hushålls- och prydnadsartiklar"
+  },
+  {
+    "code": "23420",
+    "description": "Tillverkning av keramiska sanitetsartiklar"
+  },
+  {
+    "code": "23430",
+    "description": "Tillverkning av keramiska isolatorer o.d."
+  },
+  {
+    "code": "23440",
+    "description": "Tillverkning av andra tekniska keramiska produkter"
+  },
+  {
+    "code": "23450",
+    "description": "Tillverkning av andra keramiska produkter"
+  },
+  {
+    "code": "23510",
+    "description": "Tillverkning av cement"
+  },
+  {
+    "code": "23520",
+    "description": "Tillverkning av kalk och gips"
+  },
+  {
+    "code": "23610",
+    "description": "Tillverkning av betongvaror för byggändamål"
+  },
+  {
+    "code": "23620",
+    "description": "Tillverkning av gipsvaror för byggändamål"
+  },
+  {
+    "code": "23630",
+    "description": "Tillverkning av fabriksblandad betong"
+  },
+  {
+    "code": "23640",
+    "description": "Tillverkning av murbruk"
+  },
+  {
+    "code": "23650",
+    "description": "Tillverkning av fibercementvaror"
+  },
+  {
+    "code": "23660",
+    "description": "Tillverkning av andra varor av betong, cement och gips"
+  },
+  {
+    "code": "23701",
+    "description": "Huggning, formning och slutlig bearbetning av sten för byggnadsändamål"
+  },
+  {
+    "code": "23709",
+    "description": "Huggning, formning och slutlig bearbetning av sten för prydnadsändamål"
+  },
+  {
+    "code": "23910",
+    "description": "Tillverkning av slipmedel"
+  },
+  {
+    "code": "23991",
+    "description": "Tillverkning av varor av sten- och mineralull"
+  },
+  {
+    "code": "23999",
+    "description": "Diverse övrig tillverkning av icke-metalliska mineraliska produkter"
+  },
+  {
+    "code": "24100",
+    "description": "Framställning av järn och stål samt ferrolegeringar"
+  },
+  {
+    "code": "24200",
+    "description": "Tillverkning av rör, ledningar, ihåliga profiler och tillbehör av stål"
+  },
+  {
+    "code": "24310",
+    "description": "Tillverkning av kalldragen stålstång"
+  },
+  {
+    "code": "24320",
+    "description": "Tillverkning av kallvalsade stålband"
+  },
+  {
+    "code": "24330",
+    "description": "Tillverkning av andra kallformade produkter av stål"
+  },
+  {
+    "code": "24340",
+    "description": "Tillverkning av kalldragen ståltråd"
+  },
+  {
+    "code": "24410",
+    "description": "Framställning av ädla metaller"
+  },
+  {
+    "code": "24420",
+    "description": "Framställning av aluminium"
+  },
+  {
+    "code": "24430",
+    "description": "Framställning av bly, zink och tenn"
+  },
+  {
+    "code": "24440",
+    "description": "Framställning av koppar"
+  },
+  {
+    "code": "24450",
+    "description": "Framställning av andra metaller"
+  },
+  {
+    "code": "24460",
+    "description": "Tillverkning av kärnbränsle"
+  },
+  {
+    "code": "24510",
+    "description": "Gjutning av järn"
+  },
+  {
+    "code": "24520",
+    "description": "Gjutning av stål"
+  },
+  {
+    "code": "24530",
+    "description": "Gjutning av lättmetall"
+  },
+  {
+    "code": "24540",
+    "description": "Gjutning av andra metaller"
+  },
+  {
+    "code": "25110",
+    "description": "Tillverkning av metallstommar och delar därav"
+  },
+  {
+    "code": "25120",
+    "description": "Tillverkning av dörrar och fönster av metall"
+  },
+  {
+    "code": "25210",
+    "description": "Tillverkning av radiatorer, ånggeneratorer och pannor för centraluppvärmning"
+  },
+  {
+    "code": "25220",
+    "description": "Tillverkning av andra cisterner, tankar, kar och andra behållare av metall"
+  },
+  {
+    "code": "25300",
+    "description": "Tillverkning av vapen och ammunition"
+  },
+  {
+    "code": "25400",
+    "description": "Smidning och formning av metall och pulvermetallurgi"
+  },
+  {
+    "code": "25510",
+    "description": "Beläggning och överdragning av metall"
+  },
+  {
+    "code": "25520",
+    "description": "Värmebehandling av metall"
+  },
+  {
+    "code": "25530",
+    "description": "Metallegoarbeten"
+  },
+  {
+    "code": "25610",
+    "description": "Tillverkning av bestick"
+  },
+  {
+    "code": "25620",
+    "description": "Tillverkning av lås och gångjärn"
+  },
+  {
+    "code": "25630",
+    "description": "Tillverkning av verktyg och redskap"
+  },
+  {
+    "code": "25910",
+    "description": "Tillverkning av stålfat o.d. behållare"
+  },
+  {
+    "code": "25920",
+    "description": "Tillverkning av lättmetallförpackningar"
+  },
+  {
+    "code": "25930",
+    "description": "Tillverkning av metalltrådvaror, kedjor och fjädrar"
+  },
+  {
+    "code": "25940",
+    "description": "Tillverkning av nitar och skruvar"
+  },
+  {
+    "code": "25991",
+    "description": "Tillverkning av diskbänkar, sanitetsgods m.m. av metall för byggändamål"
+  },
+  {
+    "code": "25999",
+    "description": "Annan övrig metallvarutillverkning"
+  },
+  {
+    "code": "26110",
+    "description": "Tillverkning av elektroniska komponenter"
+  },
+  {
+    "code": "26120",
+    "description": "Tillverkning av kretskort"
+  },
+  {
+    "code": "26200",
+    "description": "Tillverkning av datorer och kringutrustning"
+  },
+  {
+    "code": "26300",
+    "description": "Tillverkning av kommunikationsutrustning"
+  },
+  {
+    "code": "26400",
+    "description": "Tillverkning av hemelektronik"
+  },
+  {
+    "code": "26510",
+    "description": "Tillverkning av instrument och apparater för mätning, provning och navigering"
+  },
+  {
+    "code": "26520",
+    "description": "Urtillverkning"
+  },
+  {
+    "code": "26600",
+    "description": "Tillverkning av strålningsutrustning samt elektromedicinsk och elektroterapeutisk utrustning"
+  },
+  {
+    "code": "26700",
+    "description": "Tillverkning av optiska instrument, magnetiska och optiska medier samt fotoutrustning"
+  },
+  {
+    "code": "27110",
+    "description": "Tillverkning av elmotorer, generatorer och transformatorer"
+  },
+  {
+    "code": "27120",
+    "description": "Tillverkning av eldistributions- och elkontrollapparater"
+  },
+  {
+    "code": "27200",
+    "description": "Batteri- och ackumulatortillverkning"
+  },
+  {
+    "code": "27310",
+    "description": "Tillverkning av optiska fiberkablar"
+  },
+  {
+    "code": "27320",
+    "description": "Tillverkning av andra elektroniska och elektriska ledningar och kablar"
+  },
+  {
+    "code": "27330",
+    "description": "Tillverkning av kabeltillbehör"
+  },
+  {
+    "code": "27400",
+    "description": "Tillverkning av belysningsarmatur"
+  },
+  {
+    "code": "27510",
+    "description": "Tillverkning av elektriska hushållsmaskiner och hushållsapparater"
+  },
+  {
+    "code": "27520",
+    "description": "Tillverkning av icke-elektriska hushållsmaskiner och hushållsapparater"
+  },
+  {
+    "code": "27900",
+    "description": "Tillverkning av annan elapparatur"
+  },
+  {
+    "code": "28110",
+    "description": "Tillverkning av motorer och turbiner utom för luftfartyg och fordon"
+  },
+  {
+    "code": "28120",
+    "description": "Tillverkning av fluidteknisk utrustning"
+  },
+  {
+    "code": "28130",
+    "description": "Tillverkning av andra pumpar och kompressorer"
+  },
+  {
+    "code": "28140",
+    "description": "Tillverkning av andra kranar och ventiler"
+  },
+  {
+    "code": "28150",
+    "description": "Tillverkning av lager, kugghjul och andra delar för kraftöverföring"
+  },
+  {
+    "code": "28210",
+    "description": "Tillverkning av ugnar och monterad värmeutrustning för bostadsuppvärmning"
+  },
+  {
+    "code": "28220",
+    "description": "Tillverkning av lyft- och godshanteringsanordningar"
+  },
+  {
+    "code": "28230",
+    "description": "Tillverkning av kontorsmaskiner och kontorsutrustning, utom datorer och kringutrustning"
+  },
+  {
+    "code": "28240",
+    "description": "Tillverkning av motordrivna handverktyg"
+  },
+  {
+    "code": "28250",
+    "description": "Tillverkning av luftkonditionering, utom för hushåll"
+  },
+  {
+    "code": "28290",
+    "description": "Tillverkning av diverse övriga maskiner för allmänt ändamål"
+  },
+  {
+    "code": "28300",
+    "description": "Tillverkning av jord- och skogsbruksmaskiner"
+  },
+  {
+    "code": "28410",
+    "description": "Tillverkning av maskiner för metallbearbetning och verktygsmaskiner för bearbetning av metall"
+  },
+  {
+    "code": "28420",
+    "description": "Tillverkning av andra verktygsmaskiner"
+  },
+  {
+    "code": "28910",
+    "description": "Tillverkning av maskiner för metallurgi"
+  },
+  {
+    "code": "28920",
+    "description": "Tillverkning av gruv-, bergbrytnings- och byggmaskiner"
+  },
+  {
+    "code": "28930",
+    "description": "Tillverkning av maskiner för framställning av livsmedel, drycker och tobaksvaror"
+  },
+  {
+    "code": "28940",
+    "description": "Tillverkning av maskiner för produktion av textil-, beklädnads- och lädervaror"
+  },
+  {
+    "code": "28950",
+    "description": "Tillverkning av maskiner för produktion av massa, papper och papp"
+  },
+  {
+    "code": "28960",
+    "description": "Tillverkning av maskiner för gummi och plast"
+  },
+  {
+    "code": "28970",
+    "description": "Tillverkning av maskiner för additiv tillverkning"
+  },
+  {
+    "code": "28990",
+    "description": "Tillverkning av diverse övriga specialmaskiner"
+  },
+  {
+    "code": "29101",
+    "description": "Tillverkning av personbilar och andra lätta motorfordon"
+  },
+  {
+    "code": "29102",
+    "description": "Tillverkning av lastbilar och andra tunga motorfordon"
+  },
+  {
+    "code": "29200",
+    "description": "Tillverkning av karosserier för motorfordon; tillverkning av släpfordon och påhängsvagnar"
+  },
+  {
+    "code": "29310",
+    "description": "Tillverkning av elektrisk och elektronisk utrustning för motorfordon"
+  },
+  {
+    "code": "29320",
+    "description": "Tillverkning av andra delar och tillbehör till motorfordon"
+  },
+  {
+    "code": "30110",
+    "description": "Byggande av civila fartyg och flytande materiel"
+  },
+  {
+    "code": "30120",
+    "description": "Byggande av fritidsbåtar"
+  },
+  {
+    "code": "30130",
+    "description": "Byggande av militära skepp och fartyg"
+  },
+  {
+    "code": "30200",
+    "description": "Tillverkning av rälsfordon"
+  },
+  {
+    "code": "30310",
+    "description": "Tillverkning av civila luftfartyg, rymdfarkoster o.d."
+  },
+  {
+    "code": "30320",
+    "description": "Tillverkning av militära luftfartyg, rymdfarkoster o.d."
+  },
+  {
+    "code": "30400",
+    "description": "Tillverkning av militära stridsfordon"
+  },
+  {
+    "code": "30910",
+    "description": "Tillverkning av motorcyklar"
+  },
+  {
+    "code": "30920",
+    "description": "Tillverkning av cyklar, rullstolar o.d."
+  },
+  {
+    "code": "30990",
+    "description": "Diverse övrig transportmedelstillverkning"
+  },
+  {
+    "code": "31001",
+    "description": "Tillverkning av kontors- och butiksmöbler"
+  },
+  {
+    "code": "31002",
+    "description": "Tillverkning av kontors- och butiksinredningar"
+  },
+  {
+    "code": "31003",
+    "description": "Tillverkning av köksmöbler"
+  },
+  {
+    "code": "31004",
+    "description": "Tillverkning av köksinredningar"
+  },
+  {
+    "code": "31009",
+    "description": "Tillverkning av andra möbler och madrasser"
+  },
+  {
+    "code": "32110",
+    "description": "Prägling av mynt"
+  },
+  {
+    "code": "32120",
+    "description": "Tillverkning av smycken, guld- och silversmedsvaror"
+  },
+  {
+    "code": "32130",
+    "description": "Tillverkning av bijouterier o.d."
+  },
+  {
+    "code": "32200",
+    "description": "Tillverkning av musikinstrument"
+  },
+  {
+    "code": "32300",
+    "description": "Tillverkning av sportartiklar"
+  },
+  {
+    "code": "32400",
+    "description": "Tillverkning av spel och leksaker"
+  },
+  {
+    "code": "32501",
+    "description": "Tillverkning av medicinska och dentala instrument och tillbehör"
+  },
+  {
+    "code": "32502",
+    "description": "Tillverkning av tandproteser"
+  },
+  {
+    "code": "32910",
+    "description": "Tillverkning av borstbinderiarbeten"
+  },
+  {
+    "code": "32990",
+    "description": "Diverse övrig tillverkning"
+  },
+  {
+    "code": "33110",
+    "description": "Reparation och underhåll av metallvaror"
+  },
+  {
+    "code": "33120",
+    "description": "Reparation och underhåll av maskiner"
+  },
+  {
+    "code": "33130",
+    "description": "Reparation och underhåll av elektronisk och optisk utrustning"
+  },
+  {
+    "code": "33140",
+    "description": "Reparation och underhåll av elapparatur"
+  },
+  {
+    "code": "33150",
+    "description": "Reparation och underhåll av civila fartyg och båtar"
+  },
+  {
+    "code": "33160",
+    "description": "Reparation och underhåll av civila luftfartyg och rymdfarkoster"
+  },
+  {
+    "code": "33170",
+    "description": "Reparation och underhåll av andra civila transportmedel"
+  },
+  {
+    "code": "33180",
+    "description": "Reparation och underhåll av militära stridsfordon, skepp, båtar, luftfartyg och rymdfarkoster"
+  },
+  {
+    "code": "33190",
+    "description": "Reparation och underhåll av annan utrustning"
+  },
+  {
+    "code": "33200",
+    "description": "Installation av industrimaskiner och -utrustning"
+  },
+  {
+    "code": "35110",
+    "description": "Generering av elektricitet från icke-förnybara energikällor"
+  },
+  {
+    "code": "35120",
+    "description": "Generering av elektricitet från förnybara energikällor"
+  },
+  {
+    "code": "35130",
+    "description": "Överföring av elektricitet"
+  },
+  {
+    "code": "35140",
+    "description": "Distribution av elektricitet"
+  },
+  {
+    "code": "35150",
+    "description": "Handel med elektricitet"
+  },
+  {
+    "code": "35160",
+    "description": "Lagring av elektricitet"
+  },
+  {
+    "code": "35210",
+    "description": "Framställning av gas"
+  },
+  {
+    "code": "35220",
+    "description": "Distribution av gasformiga bränslen via rörnät"
+  },
+  {
+    "code": "35230",
+    "description": "Handel med gas via rörnät"
+  },
+  {
+    "code": "35240",
+    "description": "Lagring av gas som en del i nätförsörjningstjänster"
+  },
+  {
+    "code": "35300",
+    "description": "Försörjning av värme och kyla"
+  },
+  {
+    "code": "35400",
+    "description": "Mäklare och agenter för el och naturgas"
+  },
+  {
+    "code": "36000",
+    "description": "Vattenförsörjning"
+  },
+  {
+    "code": "37000",
+    "description": "Avloppsrening"
+  },
+  {
+    "code": "38110",
+    "description": "Insamling av icke-farligt avfall"
+  },
+  {
+    "code": "38120",
+    "description": "Insamling av farligt avfall"
+  },
+  {
+    "code": "38211",
+    "description": "Demontering av uttjänta fordon"
+  },
+  {
+    "code": "38212",
+    "description": "Demontering av elektrisk och elektronisk utrustning"
+  },
+  {
+    "code": "38213",
+    "description": "Demontering av övrig kasserad utrustning"
+  },
+  {
+    "code": "38214",
+    "description": "Återvinning av källsorterat material"
+  },
+  {
+    "code": "38215",
+    "description": "Återvinning av farligt avfall"
+  },
+  {
+    "code": "38220",
+    "description": "Energiåtervinning"
+  },
+  {
+    "code": "38230",
+    "description": "Annan återvinning av avfall"
+  },
+  {
+    "code": "38310",
+    "description": "Förbränning utan energiåtervinning"
+  },
+  {
+    "code": "38321",
+    "description": "Deponering eller slutförvaring av icke-farligt avfall"
+  },
+  {
+    "code": "38322",
+    "description": "Deponering eller slutförvaring av farligt avfall"
+  },
+  {
+    "code": "38330",
+    "description": "Annat bortskaffande av avfall"
+  },
+  {
+    "code": "39000",
+    "description": "Sanering, efterbehandling av jord och vatten samt annan verksamhet för föroreningsbekämpning"
+  },
+  {
+    "code": "41000",
+    "description": "Byggande av bostadshus och andra byggnader"
+  },
+  {
+    "code": "42110",
+    "description": "Anläggning av vägar och motorvägar"
+  },
+  {
+    "code": "42120",
+    "description": "Anläggning av järnvägar och tunnelbanor"
+  },
+  {
+    "code": "42130",
+    "description": "Anläggning av broar och tunnlar"
+  },
+  {
+    "code": "42210",
+    "description": "Allmännyttiga anläggningsarbeten för värme, vatten och avlopp"
+  },
+  {
+    "code": "42221",
+    "description": "Anläggningsarbeten för el"
+  },
+  {
+    "code": "42222",
+    "description": "Anläggningsarbeten för telekommunikation"
+  },
+  {
+    "code": "42910",
+    "description": "Vattenbyggnad"
+  },
+  {
+    "code": "42990",
+    "description": "Diverse övriga anläggningsarbeten"
+  },
+  {
+    "code": "43110",
+    "description": "Rivning av hus och byggnader"
+  },
+  {
+    "code": "43120",
+    "description": "Mark- och grundarbeten"
+  },
+  {
+    "code": "43130",
+    "description": "Markundersökning"
+  },
+  {
+    "code": "43210",
+    "description": "Elinstallationer"
+  },
+  {
+    "code": "43221",
+    "description": "Värme- och sanitetsarbeten"
+  },
+  {
+    "code": "43222",
+    "description": "Ventilationsarbeten"
+  },
+  {
+    "code": "43223",
+    "description": "Kyl- och frysinstallationsarbeten"
+  },
+  {
+    "code": "43229",
+    "description": "Övriga VVS-arbeten"
+  },
+  {
+    "code": "43230",
+    "description": "Installation av isolering"
+  },
+  {
+    "code": "43240",
+    "description": "Andra bygginstallationer"
+  },
+  {
+    "code": "43310",
+    "description": "Puts-, fasad- och stuckatörsarbeten"
+  },
+  {
+    "code": "43320",
+    "description": "Byggnadssnickeriarbeten"
+  },
+  {
+    "code": "43330",
+    "description": "Golv- och väggbeläggningsarbeten"
+  },
+  {
+    "code": "43341",
+    "description": "Måleriarbeten"
+  },
+  {
+    "code": "43342",
+    "description": "Glasmästeriarbeten"
+  },
+  {
+    "code": "43350",
+    "description": "Annan slutbehandling av byggnader"
+  },
+  {
+    "code": "43411",
+    "description": "Takarbeten av plåt"
+  },
+  {
+    "code": "43412",
+    "description": "Takarbeten av andra material än plåt"
+  },
+  {
+    "code": "43420",
+    "description": "Annan specialiserad bygg- och anläggningsverksamhet i samband med byggande av hus"
+  },
+  {
+    "code": "43500",
+    "description": "Specialiserad bygg- och anläggningsverksamhet i samband med anläggningsarbeten"
+  },
+  {
+    "code": "43600",
+    "description": "Förmedling avseende specialiserad bygg- och anläggningsverksamhet"
+  },
+  {
+    "code": "43910",
+    "description": "Murarbeten"
+  },
+  {
+    "code": "43991",
+    "description": "Uthyrning av bygg- och anläggningsmaskiner med förare"
+  },
+  {
+    "code": "43999",
+    "description": "Annan övrig specialiserad bygg- och anläggningsverksamhet"
+  },
+  {
+    "code": "46110",
+    "description": "Provisionshandel med jordbruksråvaror, levande djur, textilråvaror och textilhalvfabrikat"
+  },
+  {
+    "code": "46120",
+    "description": "Provisionshandel med bränsle, malm, metaller och industrikemikalier"
+  },
+  {
+    "code": "46130",
+    "description": "Provisionshandel med virke och byggmaterial"
+  },
+  {
+    "code": "46141",
+    "description": "Provisionshandel med maskiner, industriell utrustning, fartyg och luftfartyg utom kontorsutrustning och datorer"
+  },
+  {
+    "code": "46142",
+    "description": "Provisionshandel med kontorsutrustning och datorer"
+  },
+  {
+    "code": "46150",
+    "description": "Provisionshandel med möbler, hushålls- och järnhandelsvaror"
+  },
+  {
+    "code": "46160",
+    "description": "Provisionshandel med textilier, kläder, pälsvaror, skodon och lädervaror"
+  },
+  {
+    "code": "46170",
+    "description": "Provisionshandel med livsmedel, drycker och tobak"
+  },
+  {
+    "code": "46181",
+    "description": "Provisionshandel med motorfordon, och reservdelar och tillbehör till motorfordon"
+  },
+  {
+    "code": "46189",
+    "description": "Provisionshandel med annat specialsortiment utom motorfordon"
+  },
+  {
+    "code": "46190",
+    "description": "Icke-specialiserad provisionshandel"
+  },
+  {
+    "code": "46210",
+    "description": "Partihandel med spannmål, råtobak, utsäde och djurfoder"
+  },
+  {
+    "code": "46220",
+    "description": "Partihandel med blommor och växter"
+  },
+  {
+    "code": "46230",
+    "description": "Partihandel med levande djur"
+  },
+  {
+    "code": "46240",
+    "description": "Partihandel med hudar, skinn och läder"
+  },
+  {
+    "code": "46310",
+    "description": "Partihandel med frukt och grönsaker"
+  },
+  {
+    "code": "46321",
+    "description": "Partihandel med kött och köttvaror"
+  },
+  {
+    "code": "46322",
+    "description": "Partihandel med fisk- och fiskprodukter"
+  },
+  {
+    "code": "46330",
+    "description": "Partihandel med mejeriprodukter, ägg, matolja och matfett"
+  },
+  {
+    "code": "46340",
+    "description": "Partihandel med drycker"
+  },
+  {
+    "code": "46350",
+    "description": "Partihandel med tobak"
+  },
+  {
+    "code": "46360",
+    "description": "Partihandel med socker, choklad- och sockerkonfektyrer"
+  },
+  {
+    "code": "46370",
+    "description": "Partihandel med kaffe, te, kakao och kryddor"
+  },
+  {
+    "code": "46380",
+    "description": "Partihandel med andra livsmedel"
+  },
+  {
+    "code": "46390",
+    "description": "Icke-specialiserad partihandel med livsmedel, drycker och tobak"
+  },
+  {
+    "code": "46410",
+    "description": "Partihandel med textilier"
+  },
+  {
+    "code": "46420",
+    "description": "Partihandel med kläder och skodon"
+  },
+  {
+    "code": "46431",
+    "description": "Partihandel med elektriska hushållsmaskiner och -apparater"
+  },
+  {
+    "code": "46432",
+    "description": "Partihandel med ljud- och bildanläggningar samt videoutrustning"
+  },
+  {
+    "code": "46433",
+    "description": "Partihandel med elartiklar"
+  },
+  {
+    "code": "46434",
+    "description": "Partihandel med fotografiska och optiska produkter"
+  },
+  {
+    "code": "46440",
+    "description": "Partihandel med glas och porslin samt rengöringsmedel"
+  },
+  {
+    "code": "46450",
+    "description": "Partihandel med parfym och kosmetika"
+  },
+  {
+    "code": "46460",
+    "description": "Partihandel med medicinsk utrustning och apoteksvaror"
+  },
+  {
+    "code": "46471",
+    "description": "Partihandel med möbler, mattor och belysningsartiklar"
+  },
+  {
+    "code": "46472",
+    "description": "Partihandel med kontorsmöbler"
+  },
+  {
+    "code": "46480",
+    "description": "Partihandel med ur och guldsmedsvaror"
+  },
+  {
+    "code": "46491",
+    "description": "Partihandel med sport- och fritidsartiklar"
+  },
+  {
+    "code": "46492",
+    "description": "Partihandel med kontorsförbrukningsvaror"
+  },
+  {
+    "code": "46499",
+    "description": "Partihandel med övriga hushållsvaror"
+  },
+  {
+    "code": "46501",
+    "description": "Partihandel med datorer och kringutrustning samt programvara; samt annan kontorsutrustning"
+  },
+  {
+    "code": "46502",
+    "description": "Partihandel med elektronikkomponenter"
+  },
+  {
+    "code": "46503",
+    "description": "Partihandel med telekommunikationsutrustning"
+  },
+  {
+    "code": "46610",
+    "description": "Partihandel med jordbruksmaskiner och jordbruksutrustning"
+  },
+  {
+    "code": "46620",
+    "description": "Partihandel med verktygsmaskiner"
+  },
+  {
+    "code": "46630",
+    "description": "Partihandel med gruv-, bygg- och anläggningsmaskiner"
+  },
+  {
+    "code": "46641",
+    "description": "Partihandel med mät- och precisionsinstrument"
+  },
+  {
+    "code": "46642",
+    "description": "Partihandel med datoriserad materialhanteringsutrustning"
+  },
+  {
+    "code": "46649",
+    "description": "Partihandel med diverse andra maskiner och diverse annan utrustning"
+  },
+  {
+    "code": "46711",
+    "description": "Partihandel med personbilar och lätta motorfordon"
+  },
+  {
+    "code": "46712",
+    "description": "Partihandel med lastbilar, bussar och specialfordon"
+  },
+  {
+    "code": "46713",
+    "description": "Partihandel med husvagnar, husbilar, släpfordon och påhängsvagnar"
+  },
+  {
+    "code": "46720",
+    "description": "Partihandel med reservdelar och tillbehör till motorfordon"
+  },
+  {
+    "code": "46730",
+    "description": "Partihandel med motorcyklar, reservdelar och tillbehör till motorcyklar"
+  },
+  {
+    "code": "46810",
+    "description": "Partihandel med bränslen"
+  },
+  {
+    "code": "46820",
+    "description": "Partihandel med metaller och metallmalmer"
+  },
+  {
+    "code": "46831",
+    "description": "Partihandel med virke och andra byggmaterial"
+  },
+  {
+    "code": "46832",
+    "description": "Partihandel med sanitetsgods"
+  },
+  {
+    "code": "46841",
+    "description": "Partihandel med järnhandelsvaror"
+  },
+  {
+    "code": "46842",
+    "description": "Partihandel med VVS-varor"
+  },
+  {
+    "code": "46850",
+    "description": "Partihandel med kemiska produkter"
+  },
+  {
+    "code": "46860",
+    "description": "Partihandel med andra insatsvaror"
+  },
+  {
+    "code": "46871",
+    "description": "Partihandel med uttjänta fordon"
+  },
+  {
+    "code": "46872",
+    "description": "Partihandel med metallavfall och metallskrot"
+  },
+  {
+    "code": "46873",
+    "description": "Partihandel med avfall och skrot av icke-metall"
+  },
+  {
+    "code": "46890",
+    "description": "Diverse övrig specialiserad partihandel"
+  },
+  {
+    "code": "46900",
+    "description": "Icke-specialiserad partihandel"
+  },
+  {
+    "code": "47111",
+    "description": "Varuhus- och stormarknadshandel, mest livsmedel, drycker och tobak"
+  },
+  {
+    "code": "47112",
+    "description": "Livsmedelshandel med brett sortiment, ej varuhus eller stormarknad"
+  },
+  {
+    "code": "47113",
+    "description": "Detaljhandel via internet eller postorder med brett sortiment, mest livsmedel, drycker och tobak"
+  },
+  {
+    "code": "47121",
+    "description": "Annan varuhus- eller stormarknadshandel"
+  },
+  {
+    "code": "47122",
+    "description": "Övrig detaljhandel med brett sortiment"
+  },
+  {
+    "code": "47123",
+    "description": "Detaljhandel via internet eller postorder med brett sortiment"
+  },
+  {
+    "code": "47210",
+    "description": "Detaljhandel med frukt och grönsaker"
+  },
+  {
+    "code": "47220",
+    "description": "Detaljhandel med kött och charkuterier"
+  },
+  {
+    "code": "47230",
+    "description": "Detaljhandel med fisk, skal- och blötdjur"
+  },
+  {
+    "code": "47241",
+    "description": "Detaljhandel med bröd och konditorivaror"
+  },
+  {
+    "code": "47242",
+    "description": "Detaljhandel med konfektyrer"
+  },
+  {
+    "code": "47250",
+    "description": "Detaljhandel med drycker"
+  },
+  {
+    "code": "47260",
+    "description": "Detaljhandel med tobaksvaror"
+  },
+  {
+    "code": "47271",
+    "description": "Detaljhandel med hälsokost"
+  },
+  {
+    "code": "47272",
+    "description": "Detaljhandel med andra livsmedel utom hälsokost"
+  },
+  {
+    "code": "47300",
+    "description": "Detaljhandel med drivmedel"
+  },
+  {
+    "code": "47401",
+    "description": "Detaljhandel med datorer, programvara, data- och tv-spel"
+  },
+  {
+    "code": "47402",
+    "description": "Detaljhandel med telekommunikationsutrustning"
+  },
+  {
+    "code": "47403",
+    "description": "Detaljhandel med ljud- och bildanläggningar samt videoutrustning"
+  },
+  {
+    "code": "47404",
+    "description": "Detaljhandel via internet eller postorder med informations- och kommunikationsutrustning"
+  },
+  {
+    "code": "47510",
+    "description": "Detaljhandel med textilier"
+  },
+  {
+    "code": "47521",
+    "description": "Detaljhandel med virke och byggvaror"
+  },
+  {
+    "code": "47522",
+    "description": "Detaljhandel med järn- och VVS-varor"
+  },
+  {
+    "code": "47523",
+    "description": "Detaljhandel med färger, fernissor och lacker"
+  },
+  {
+    "code": "47531",
+    "description": "Detaljhandel med mattor och annan vägg- och golvbeklädnad"
+  },
+  {
+    "code": "47532",
+    "description": "Detaljhandel med inredningstextilier"
+  },
+  {
+    "code": "47533",
+    "description": "Detaljhandel via internet eller postorder med mattor och inredningstextilier"
+  },
+  {
+    "code": "47541",
+    "description": "Detaljhandel med elektriska hushållsmaskiner och hushållsapparater, utom via internet eller postorder"
+  },
+  {
+    "code": "47542",
+    "description": "Detaljhandel via internet eller postorder med elektriska hushållsmaskiner och hushållsapparater"
+  },
+  {
+    "code": "47551",
+    "description": "Detaljhandel med möbler"
+  },
+  {
+    "code": "47552",
+    "description": "Detaljhandel med belysningsartiklar, bordsartiklar och hushållsartiklar utom möbler"
+  },
+  {
+    "code": "47553",
+    "description": "Detaljhandel via internet eller postorder med möbler, belysningsartiklar, bordsartiklar och hushållsartiklar"
+  },
+  {
+    "code": "47611",
+    "description": "Detaljhandel med böcker, utom via internet eller postorder"
+  },
+  {
+    "code": "47612",
+    "description": "Detaljhandel via internet eller postorder med böcker"
+  },
+  {
+    "code": "47621",
+    "description": "Detaljhandel med tidningar"
+  },
+  {
+    "code": "47622",
+    "description": "Detaljhandel med kontorsförbrukningsvaror"
+  },
+  {
+    "code": "47631",
+    "description": "Detaljhandel med sport- och fritidsartiklar utom cyklar och båtar"
+  },
+  {
+    "code": "47632",
+    "description": "Detaljhandel med cyklar"
+  },
+  {
+    "code": "47633",
+    "description": "Detaljhandel med båtar"
+  },
+  {
+    "code": "47634",
+    "description": "Detaljhandel via internet eller postorder med sport- och fritidsartiklar"
+  },
+  {
+    "code": "47641",
+    "description": "Detaljhandel med spel och leksaker, utom via internet eller postorder"
+  },
+  {
+    "code": "47642",
+    "description": "Detaljhandel via internet eller postorder med spel- och leksaker"
+  },
+  {
+    "code": "47691",
+    "description": "Detaljhandel med musikinstrument och noter"
+  },
+  {
+    "code": "47692",
+    "description": "Detaljhandel med konst samt galleriverksamhet"
+  },
+  {
+    "code": "47693",
+    "description": "Detaljhandel med media för musik och bild"
+  },
+  {
+    "code": "47694",
+    "description": "Detaljhandel via internet eller postorder med övriga kultur- och fritidsartiklar"
+  },
+  {
+    "code": "47699",
+    "description": "Detaljhandel med andra övriga kultur- och fritidsartiklar"
+  },
+  {
+    "code": "47711",
+    "description": "Detaljhandel med kläder, utom via internet eller postorder"
+  },
+  {
+    "code": "47712",
+    "description": "Detaljhandel via internet eller postorder med kläder"
+  },
+  {
+    "code": "47721",
+    "description": "Detaljhandel med skodon"
+  },
+  {
+    "code": "47722",
+    "description": "Detaljhandel med väskor, reseffekter och lädervaror"
+  },
+  {
+    "code": "47723",
+    "description": "Detaljhandel via internet eller postorder med skodon och lädervaror"
+  },
+  {
+    "code": "47731",
+    "description": "Detaljhandel med apoteksvaror, utom via internet eller postorder"
+  },
+  {
+    "code": "47732",
+    "description": "Detaljhandel via internet eller postorder med apoteksvaror"
+  },
+  {
+    "code": "47741",
+    "description": "Detaljhandel med medicinska och ortopediska artiklar, utom glasögon och andra optiska artiklar"
+  },
+  {
+    "code": "47742",
+    "description": "Detaljhandel med glasögon och andra optiska artiklar utom fotoutrustning"
+  },
+  {
+    "code": "47751",
+    "description": "Detaljhandel med kosmetika och hygienartiklar, utom via internet eller postorder"
+  },
+  {
+    "code": "47752",
+    "description": "Detaljhandel via internet eller postorder med kosmetika och hygienartiklar"
+  },
+  {
+    "code": "47761",
+    "description": "Detaljhandel med blommor och andra växter, frön och gödselmedel"
+  },
+  {
+    "code": "47762",
+    "description": "Detaljhandel med små sällskapsdjur"
+  },
+  {
+    "code": "47771",
+    "description": "Detaljhandel med ur, guldsmedsvaror och smycken, utom via internet eller postorder"
+  },
+  {
+    "code": "47772",
+    "description": "Detaljhandel via internet eller postorder med ur, guldsmedsvaror och smycken"
+  },
+  {
+    "code": "47781",
+    "description": "Detaljhandel med andra optiska artiklar utom fotoutrustning"
+  },
+  {
+    "code": "47782",
+    "description": "Detaljhandel med fotoutrustning"
+  },
+  {
+    "code": "47789",
+    "description": "Övrig specialiserad detaljhandel"
+  },
+  {
+    "code": "47791",
+    "description": "Detaljhandel med antikviteter och begagnade böcker"
+  },
+  {
+    "code": "47792",
+    "description": "Detaljhandel med övriga begagnade varor"
+  },
+  {
+    "code": "47811",
+    "description": "Detaljhandel med personbilar och lätta motorfordon"
+  },
+  {
+    "code": "47812",
+    "description": "Detaljhandel med lastbilar, bussar och specialfordon"
+  },
+  {
+    "code": "47813",
+    "description": "Detaljhandel med husvagnar, husbilar, släpfordon och påhängsvagnar"
+  },
+  {
+    "code": "47820",
+    "description": "Detaljhandel med reservdelar och tillbehör till motorfordon"
+  },
+  {
+    "code": "47830",
+    "description": "Detaljhandel med motorcyklar, reservdelar och tillbehör till motorcyklar"
+  },
+  {
+    "code": "47910",
+    "description": "Förmedling avseende icke-specialiserad detaljhandel"
+  },
+  {
+    "code": "47920",
+    "description": "Förmedling avseende specialiserad detaljhandel"
+  },
+  {
+    "code": "49110",
+    "description": "Tung järnvägstransport, passagerartrafik"
+  },
+  {
+    "code": "49120",
+    "description": "Annan järnvägstransport, passagerartrafik"
+  },
+  {
+    "code": "49200",
+    "description": "Järnvägstransport, godstrafik"
+  },
+  {
+    "code": "49310",
+    "description": "Reguljär vägtransport, passagerartrafik"
+  },
+  {
+    "code": "49320",
+    "description": "Icke-reguljär vägtransport, passagerartrafik"
+  },
+  {
+    "code": "49330",
+    "description": "Passagerartrafik på beställning, fordon med förare"
+  },
+  {
+    "code": "49340",
+    "description": "Kabinbanor och skidliftar, passagerartrafik"
+  },
+  {
+    "code": "49390",
+    "description": "Diverse övrig landtransport av passagerare"
+  },
+  {
+    "code": "49410",
+    "description": "Vägtransport, godstrafik"
+  },
+  {
+    "code": "49420",
+    "description": "Flyttjänster"
+  },
+  {
+    "code": "49500",
+    "description": "Transport i rörsystem"
+  },
+  {
+    "code": "50101",
+    "description": "Reguljär sjötrafik över hav och kust av passagerare"
+  },
+  {
+    "code": "50102",
+    "description": "Icke reguljär sjötrafik över hav och kust av passagerare"
+  },
+  {
+    "code": "50201",
+    "description": "Reguljär sjötrafik över hav och kust av gods"
+  },
+  {
+    "code": "50202",
+    "description": "Icke reguljär sjötrafik över hav och kust av gods"
+  },
+  {
+    "code": "50301",
+    "description": "Reguljär sjötrafik på inre vattenvägar av passagerare"
+  },
+  {
+    "code": "50302",
+    "description": "Icke reguljär sjötrafik på inre vattenvägar av passagerare"
+  },
+  {
+    "code": "50401",
+    "description": "Reguljär sjötrafik på inre vattenvägar av gods"
+  },
+  {
+    "code": "50402",
+    "description": "Icke reguljär sjötrafik på inre vattenvägar av gods"
+  },
+  {
+    "code": "51101",
+    "description": "Reguljär lufttransport av passagerare"
+  },
+  {
+    "code": "51102",
+    "description": "Icke reguljär lufttransport av passagerare"
+  },
+  {
+    "code": "51211",
+    "description": "Reguljär lufttransport av gods"
+  },
+  {
+    "code": "51212",
+    "description": "Icke reguljär lufttransport av gods"
+  },
+  {
+    "code": "51220",
+    "description": "Rymdfart"
+  },
+  {
+    "code": "52100",
+    "description": "Magasinering och varulagring"
+  },
+  {
+    "code": "52211",
+    "description": "Bärgning avseende landtransport"
+  },
+  {
+    "code": "52219",
+    "description": "Övrig stödverksamhet avseende landtransport"
+  },
+  {
+    "code": "52220",
+    "description": "Stödverksamhet avseende sjötransport"
+  },
+  {
+    "code": "52230",
+    "description": "Stödverksamhet avseende lufttransport"
+  },
+  {
+    "code": "52241",
+    "description": "Hamngodshantering"
+  },
+  {
+    "code": "52249",
+    "description": "Övrig godshantering"
+  },
+  {
+    "code": "52250",
+    "description": "Logistikverksamhet"
+  },
+  {
+    "code": "52260",
+    "description": "Annan stödverksamhet avseende transport"
+  },
+  {
+    "code": "52310",
+    "description": "Förmedling avseende godstransport"
+  },
+  {
+    "code": "52320",
+    "description": "Förmedling avseende passagerartransport"
+  },
+  {
+    "code": "53100",
+    "description": "Postbefordran via nationella posten"
+  },
+  {
+    "code": "53201",
+    "description": "Annan postbefordran och tidningsdistribution"
+  },
+  {
+    "code": "53202",
+    "description": "Bud- och kurirverksamhet"
+  },
+  {
+    "code": "53300",
+    "description": "Förmedling avseende postbefordran samt kurirverksamhet"
+  },
+  {
+    "code": "55101",
+    "description": "Hotellverksamhet med restaurangrörelse"
+  },
+  {
+    "code": "55102",
+    "description": "Drift av konferensanläggningar med boende"
+  },
+  {
+    "code": "55103",
+    "description": "Hotellverksamhet utan restaurangrörelse"
+  },
+  {
+    "code": "55201",
+    "description": "Vandrarhemsverksamhet"
+  },
+  {
+    "code": "55202",
+    "description": "Stug- och rumsuthyrning"
+  },
+  {
+    "code": "55300",
+    "description": "Campingplatsverksamhet"
+  },
+  {
+    "code": "55400",
+    "description": "Förmedling avseende hotell- och logiverksamhet"
+  },
+  {
+    "code": "55900",
+    "description": "Annan logiverksamhet"
+  },
+  {
+    "code": "56110",
+    "description": "Restaurangverksamhet"
+  },
+  {
+    "code": "56120",
+    "description": "Mobil restaurangverksamhet"
+  },
+  {
+    "code": "56210",
+    "description": "Cateringverksamhet vid enskilda evenemang"
+  },
+  {
+    "code": "56221",
+    "description": "Drift av personalmatsalar"
+  },
+  {
+    "code": "56222",
+    "description": "Centralköksverksamhet för sjukhus, skolor, omsorgs- och andra institutioner"
+  },
+  {
+    "code": "56229",
+    "description": "Övrig centralköks- och cateringverksamhet"
+  },
+  {
+    "code": "56300",
+    "description": "Barverksamhet"
+  },
+  {
+    "code": "56400",
+    "description": "Förmedling avseende restaurang-, catering- och barverksamhet"
+  },
+  {
+    "code": "58110",
+    "description": "Utgivning av böcker"
+  },
+  {
+    "code": "58121",
+    "description": "Dagstidningsutgivning"
+  },
+  {
+    "code": "58122",
+    "description": "Annonstidningsutgivning"
+  },
+  {
+    "code": "58130",
+    "description": "Utgivning av tidskrifter"
+  },
+  {
+    "code": "58190",
+    "description": "Annan förlagsverksamhet, utom utgivning av programvara"
+  },
+  {
+    "code": "58210",
+    "description": "Utgivning av datorspel"
+  },
+  {
+    "code": "58290",
+    "description": "Utgivning av annan programvara"
+  },
+  {
+    "code": "59110",
+    "description": "Produktion av film, video och tv-program"
+  },
+  {
+    "code": "59120",
+    "description": "Efterproduktion av film, video och tv-program"
+  },
+  {
+    "code": "59130",
+    "description": "Film- och videodistribution"
+  },
+  {
+    "code": "59140",
+    "description": "Filmvisning"
+  },
+  {
+    "code": "59200",
+    "description": "Ljudinspelning och musikutgivning"
+  },
+  {
+    "code": "60100",
+    "description": "Radiosändning och distribution av ljudinspelningar"
+  },
+  {
+    "code": "60200",
+    "description": "Planering och sändning av tv-program samt distribution av video"
+  },
+  {
+    "code": "60310",
+    "description": "Nyhetsförmedling"
+  },
+  {
+    "code": "60390",
+    "description": "Annan distribution av medieinnehåll"
+  },
+  {
+    "code": "61100",
+    "description": "Trådbunden och trådlös telekommunikation samt telekommunikation via satellit"
+  },
+  {
+    "code": "61200",
+    "description": "Återförsäljning och förmedling avseende telekommunikation"
+  },
+  {
+    "code": "61900",
+    "description": "Annan telekommunikation"
+  },
+  {
+    "code": "62100",
+    "description": "Dataprogrammering"
+  },
+  {
+    "code": "62201",
+    "description": "Datakonsultverksamhet"
+  },
+  {
+    "code": "62202",
+    "description": "Datordrifttjänster"
+  },
+  {
+    "code": "62900",
+    "description": "Annan it- och dataverksamhet"
+  },
+  {
+    "code": "63100",
+    "description": "Datainfrastruktur, databehandling, hosting o.d."
+  },
+  {
+    "code": "63910",
+    "description": "Webbportaler"
+  },
+  {
+    "code": "63920",
+    "description": "Övrig informationsverksamhet"
+  },
+  {
+    "code": "64110",
+    "description": "Centralbanksverksamhet"
+  },
+  {
+    "code": "64190",
+    "description": "Annan monetär finansförmedling"
+  },
+  {
+    "code": "64211",
+    "description": "Holdingverksamhet i finansiella koncerner"
+  },
+  {
+    "code": "64212",
+    "description": "Holdingverksamhet i icke-finansiella koncerner"
+  },
+  {
+    "code": "64220",
+    "description": "Conduitverksamhet"
+  },
+  {
+    "code": "64310",
+    "description": "Penningmarknadsfonder och andra fonder än penningmarknadsfonder"
+  },
+  {
+    "code": "64320",
+    "description": "Stiftelser, dödsbon och brevlådeföretag"
+  },
+  {
+    "code": "64910",
+    "description": "Finansiell leasing"
+  },
+  {
+    "code": "64920",
+    "description": "Annan kreditgivning"
+  },
+  {
+    "code": "64991",
+    "description": "Investmentverksamhet"
+  },
+  {
+    "code": "64992",
+    "description": "Riskkapitalbolagsverksamhet"
+  },
+  {
+    "code": "64993",
+    "description": "Handel med och förvaltning av värdepapper, för egen räkning"
+  },
+  {
+    "code": "64994",
+    "description": "Förvaltning av och handel med värdepapper, för en begränsad och sluten krets av ägare"
+  },
+  {
+    "code": "64999",
+    "description": "Diverse övrig finansförmedling"
+  },
+  {
+    "code": "65111",
+    "description": "Fondanknuten livförsäkring"
+  },
+  {
+    "code": "65119",
+    "description": "Övrig livförsäkring"
+  },
+  {
+    "code": "65120",
+    "description": "Skadeförsäkring"
+  },
+  {
+    "code": "65200",
+    "description": "Återförsäkring"
+  },
+  {
+    "code": "65300",
+    "description": "Pensionsfondsverksamhet"
+  },
+  {
+    "code": "66110",
+    "description": "Administration avseende finansiella marknader"
+  },
+  {
+    "code": "66120",
+    "description": "Verksamhet utförd av värdepappers- och varumäklare"
+  },
+  {
+    "code": "66190",
+    "description": "Annan stödverksamhet avseende finansiella tjänster utom försäkrings- och pensionsfondsverksamhet"
+  },
+  {
+    "code": "66210",
+    "description": "Risk- och skadebedömning"
+  },
+  {
+    "code": "66220",
+    "description": "Verksamhet utförd av försäkringsombud och försäkringsmäklare"
+  },
+  {
+    "code": "66290",
+    "description": "Övrig stödverksamhet avseende försäkrings- och pensionsfondsverksamhet"
+  },
+  {
+    "code": "66301",
+    "description": "Förvaltning av investeringsfonder"
+  },
+  {
+    "code": "66309",
+    "description": "Annan fondförvaltning"
+  },
+  {
+    "code": "68110",
+    "description": "Handel med egna fastigheter"
+  },
+  {
+    "code": "68120",
+    "description": "Utformning av byggprojekt"
+  },
+  {
+    "code": "68201",
+    "description": "Uthyrning och förvaltning av egna eller arrenderade bostäder"
+  },
+  {
+    "code": "68202",
+    "description": "Uthyrning och förvaltning av egna eller arrenderade industrilokaler"
+  },
+  {
+    "code": "68203",
+    "description": "Uthyrning och förvaltning av egna eller arrenderade, andra lokaler"
+  },
+  {
+    "code": "68204",
+    "description": "Förvaltning i bostadsrättsföreningar"
+  },
+  {
+    "code": "68209",
+    "description": "Övrig förvaltning av egna eller arrenderade fastigheter"
+  },
+  {
+    "code": "68310",
+    "description": "Förmedling avseende fastighetsverksamhet"
+  },
+  {
+    "code": "68320",
+    "description": "Annan fastighetsförmedling och fastighetsförvaltning på uppdrag"
+  },
+  {
+    "code": "69101",
+    "description": "Advokatbyråverksamhet"
+  },
+  {
+    "code": "69102",
+    "description": "Juridiska byråers verksamhet m.m."
+  },
+  {
+    "code": "69201",
+    "description": "Redovisning och bokföring; skatterådgivning"
+  },
+  {
+    "code": "69202",
+    "description": "Revision"
+  },
+  {
+    "code": "70100",
+    "description": "Verksamheter som utövas av huvudkontor"
+  },
+  {
+    "code": "70200",
+    "description": "Konsultverksamhet avseende företags organisation"
+  },
+  {
+    "code": "71110",
+    "description": "Arkitektverksamhet"
+  },
+  {
+    "code": "71121",
+    "description": "Teknisk konsultverksamhet inom bygg- och anläggningsteknik"
+  },
+  {
+    "code": "71122",
+    "description": "Teknisk konsultverksamhet inom industriteknik"
+  },
+  {
+    "code": "71123",
+    "description": "Teknisk konsultverksamhet inom elteknik"
+  },
+  {
+    "code": "71124",
+    "description": "Teknisk konsultverksamhet inom energi-, miljö- och VVS-teknik"
+  },
+  {
+    "code": "71129",
+    "description": "Övrig teknisk konsultverksamhet"
+  },
+  {
+    "code": "71200",
+    "description": "Teknisk provning och analys"
+  },
+  {
+    "code": "72101",
+    "description": "Bioteknisk forskning och utveckling"
+  },
+  {
+    "code": "72109",
+    "description": "Annan naturvetenskaplig och teknisk forskning och utveckling"
+  },
+  {
+    "code": "72200",
+    "description": "Samhällsvetenskaplig och humanistisk forskning och utveckling"
+  },
+  {
+    "code": "73111",
+    "description": "Reklambyråverksamhet"
+  },
+  {
+    "code": "73112",
+    "description": "Direktreklamverksamhet"
+  },
+  {
+    "code": "73119",
+    "description": "Övrig reklamverksamhet"
+  },
+  {
+    "code": "73120",
+    "description": "Mediebyråverksamhet och annonsförsäljning"
+  },
+  {
+    "code": "73200",
+    "description": "Marknads- och opinionsundersökning"
+  },
+  {
+    "code": "73300",
+    "description": "PR och kommunikation"
+  },
+  {
+    "code": "74110",
+    "description": "Industridesign och modedesign"
+  },
+  {
+    "code": "74120",
+    "description": "Grafisk design och visuell kommunikation"
+  },
+  {
+    "code": "74130",
+    "description": "Inredningsdesign"
+  },
+  {
+    "code": "74140",
+    "description": "Annan specialiserad designverksamhet"
+  },
+  {
+    "code": "74200",
+    "description": "Fotoverksamhet"
+  },
+  {
+    "code": "74300",
+    "description": "Översättning och tolkning"
+  },
+  {
+    "code": "74910",
+    "description": "Patentförmedling samt marknadsföring av patent"
+  },
+  {
+    "code": "74990",
+    "description": "All övrig verksamhet inom juridik, ekonomi, vetenskap och teknik"
+  },
+  {
+    "code": "75000",
+    "description": "Veterinärverksamhet"
+  },
+  {
+    "code": "77110",
+    "description": "Uthyrning och leasing av personbilar och lätta motorfordon"
+  },
+  {
+    "code": "77120",
+    "description": "Uthyrning och leasing av lastbilar och andra tunga motorfordon"
+  },
+  {
+    "code": "77210",
+    "description": "Uthyrning och leasing av fritids- och sportutrustning"
+  },
+  {
+    "code": "77220",
+    "description": "Uthyrning och leasing av andra hushållsartiklar och varor för personligt bruk"
+  },
+  {
+    "code": "77310",
+    "description": "Uthyrning och leasing av jordbruksmaskiner och jordbruksredskap"
+  },
+  {
+    "code": "77320",
+    "description": "Uthyrning och leasing av bygg- och anläggningsmaskiner"
+  },
+  {
+    "code": "77330",
+    "description": "Uthyrning och leasing av kontorsmaskiner, kontorsutrustning och datorer"
+  },
+  {
+    "code": "77340",
+    "description": "Uthyrning och leasing av fartyg och båtar"
+  },
+  {
+    "code": "77350",
+    "description": "Uthyrning och leasing av flygplan"
+  },
+  {
+    "code": "77390",
+    "description": "Uthyrning och leasing av diverse övrig utrustning samt diverse övriga maskiner och materiella tillgångar"
+  },
+  {
+    "code": "77400",
+    "description": "Leasing av immateriell egendom och liknande produkter, med undantag för upphovsrättsskyddade verk"
+  },
+  {
+    "code": "77510",
+    "description": "Förmedling avseende uthyrning och leasing av personbilar, husbilar och släpfordon"
+  },
+  {
+    "code": "77520",
+    "description": "Förmedling avseende uthyrning och leasing av andra materiella tillgångar och icke-finansiella immateriella tillgångar"
+  },
+  {
+    "code": "78100",
+    "description": "Arbetsförmedling och rekrytering"
+  },
+  {
+    "code": "78201",
+    "description": "Personaluthyrning"
+  },
+  {
+    "code": "78202",
+    "description": "Övrigt tillhandahållande av personalfunktioner"
+  },
+  {
+    "code": "79110",
+    "description": "Resebyråverksamhet"
+  },
+  {
+    "code": "79120",
+    "description": "Researrangemang"
+  },
+  {
+    "code": "79900",
+    "description": "Turist- och bokningsverksamhet"
+  },
+  {
+    "code": "80010",
+    "description": "Bevakningsverksamhet och privat säkerhetsverksamhet"
+  },
+  {
+    "code": "80090",
+    "description": "Övrig säkerhetsverksamhet"
+  },
+  {
+    "code": "81100",
+    "description": "Fastighetsrelaterad stödverksamhet"
+  },
+  {
+    "code": "81210",
+    "description": "Lokalvård"
+  },
+  {
+    "code": "81221",
+    "description": "Rengöring av byggnader"
+  },
+  {
+    "code": "81222",
+    "description": "Skorstensfejarverksamhet"
+  },
+  {
+    "code": "81230",
+    "description": "Annan rengöring"
+  },
+  {
+    "code": "81300",
+    "description": "Skötsel och underhåll av grönytor"
+  },
+  {
+    "code": "82100",
+    "description": "Kontorstjänster"
+  },
+  {
+    "code": "82200",
+    "description": "Callcenterverksamhet"
+  },
+  {
+    "code": "82300",
+    "description": "Arrangemang av kongresser och mässor"
+  },
+  {
+    "code": "82400",
+    "description": "Förmedling avseende övrig stödverksamhet till företag"
+  },
+  {
+    "code": "82910",
+    "description": "Inkassoföretags och kreditupplysningsföretags verksamhet"
+  },
+  {
+    "code": "82920",
+    "description": "Förpackningsverksamhet"
+  },
+  {
+    "code": "82990",
+    "description": "Diverse övrig stödverksamhet till företag"
+  },
+  {
+    "code": "84110",
+    "description": "Övergripande offentlig förvaltning"
+  },
+  {
+    "code": "84121",
+    "description": "Offentlig förvaltning av grundskole- och gymnasieskoleutbildning"
+  },
+  {
+    "code": "84122",
+    "description": "Offentlig förvaltning av universitets- och högskoleutbildning samt forskning"
+  },
+  {
+    "code": "84123",
+    "description": "Offentlig förvaltning av hälso- och sjukvård"
+  },
+  {
+    "code": "84124",
+    "description": "Offentlig förvaltning av omsorg och socialtjänst"
+  },
+  {
+    "code": "84125",
+    "description": "Offentlig förvaltning av program för kultur, miljö, boende m.m."
+  },
+  {
+    "code": "84130",
+    "description": "Offentlig förvaltning av näringslivsprogram"
+  },
+  {
+    "code": "84210",
+    "description": "Utrikesförvaltning"
+  },
+  {
+    "code": "84221",
+    "description": "Militärt försvar; gemensam verksamhet för totalförsvaret"
+  },
+  {
+    "code": "84222",
+    "description": "Civilt försvar och frivilligförsvar"
+  },
+  {
+    "code": "84231",
+    "description": "Åklagar- och domstolsverksamhet"
+  },
+  {
+    "code": "84232",
+    "description": "Kriminalvård"
+  },
+  {
+    "code": "84240",
+    "description": "Polisverksamhet"
+  },
+  {
+    "code": "84250",
+    "description": "Brand- och räddningsverksamhet"
+  },
+  {
+    "code": "84300",
+    "description": "Obligatorisk socialförsäkring"
+  },
+  {
+    "code": "85100",
+    "description": "Förskoleutbildning"
+  },
+  {
+    "code": "85201",
+    "description": "Grundskoleutbildning och förskoleklass"
+  },
+  {
+    "code": "85202",
+    "description": "Utbildning inom anpassad grundskola"
+  },
+  {
+    "code": "85311",
+    "description": "Studieförberedande gymnasial utbildning utom kommunal vuxenutbildning"
+  },
+  {
+    "code": "85312",
+    "description": "Kommunal vuxenutbildning o.d."
+  },
+  {
+    "code": "85321",
+    "description": "Gymnasial yrkesutbildning"
+  },
+  {
+    "code": "85322",
+    "description": "Utbildning inom anpassad gymnasieskola"
+  },
+  {
+    "code": "85323",
+    "description": "Annan gymnasial utbildning"
+  },
+  {
+    "code": "85324",
+    "description": "Yrkesförarutbildning m.m."
+  },
+  {
+    "code": "85330",
+    "description": "Eftergymnasial utbildning vid annat än universitet eller högskola"
+  },
+  {
+    "code": "85400",
+    "description": "Universitets- eller högskoleutbildning"
+  },
+  {
+    "code": "85510",
+    "description": "Sport- och fritidsutbildning"
+  },
+  {
+    "code": "85521",
+    "description": "Kommunala kulturskolans utbildning"
+  },
+  {
+    "code": "85522",
+    "description": "Övrig musik-, dans- och kulturell utbildning"
+  },
+  {
+    "code": "85530",
+    "description": "Trafikskoleverksamhet"
+  },
+  {
+    "code": "85591",
+    "description": "Arbetsmarknadsutbildning"
+  },
+  {
+    "code": "85592",
+    "description": "Folkhögskoleutbildning"
+  },
+  {
+    "code": "85593",
+    "description": "Studieförbundens och frivilligorganisationernas utbildning"
+  },
+  {
+    "code": "85594",
+    "description": "Personalutbildning"
+  },
+  {
+    "code": "85599",
+    "description": "Annan övrig utbildning"
+  },
+  {
+    "code": "85610",
+    "description": "Förmedling avseende kurser och övrig undervisning"
+  },
+  {
+    "code": "85690",
+    "description": "Övrig stödverksamhet för utbildningsväsendet"
+  },
+  {
+    "code": "86101",
+    "description": "Sluten primärvård"
+  },
+  {
+    "code": "86102",
+    "description": "Specialiserad sluten somatisk hälso- och sjukvård på sjukhus"
+  },
+  {
+    "code": "86103",
+    "description": "Specialiserad sluten psykiatrisk hälso- och sjukvård på sjukhus"
+  },
+  {
+    "code": "86211",
+    "description": "Primärvårdsmottagningar med läkare m.m."
+  },
+  {
+    "code": "86212",
+    "description": "Annan allmän öppen hälso- och sjukvård, ej primärvård"
+  },
+  {
+    "code": "86221",
+    "description": "Specialistläkarverksamhet inom öppenvård, på sjukhus"
+  },
+  {
+    "code": "86222",
+    "description": "Specialistläkarverksamhet inom öppenvård, ej på sjukhus"
+  },
+  {
+    "code": "86230",
+    "description": "Tandläkarverksamhet"
+  },
+  {
+    "code": "86910",
+    "description": "Medicinsk laboratorieverksamhet och bilddiagnostik"
+  },
+  {
+    "code": "86920",
+    "description": "Ambulanstransporter och ambulanssjukvård"
+  },
+  {
+    "code": "86930",
+    "description": "Psykologi- och psykoterapiverksamhet, utom läkare"
+  },
+  {
+    "code": "86940",
+    "description": "Sjuksköterske- och barnmorskeverksamhet"
+  },
+  {
+    "code": "86950",
+    "description": "Fysioterapeutisk verksamhet"
+  },
+  {
+    "code": "86960",
+    "description": "Traditionell, komplementär och alternativ medicin"
+  },
+  {
+    "code": "86970",
+    "description": "Förmedling avseende sjukvård, tandvård och annan hälso- och sjukvård"
+  },
+  {
+    "code": "86991",
+    "description": "Tandhygienistverksamhet"
+  },
+  {
+    "code": "86999",
+    "description": "Annan övrig hälso- och sjukvård"
+  },
+  {
+    "code": "87100",
+    "description": "Boende med sjuksköterskevård"
+  },
+  {
+    "code": "87201",
+    "description": "Boende med särskild service för personer med psykisk funktionsnedsättning"
+  },
+  {
+    "code": "87202",
+    "description": "Boende med särskild service för barn och ungdomar med missbruksproblem"
+  },
+  {
+    "code": "87203",
+    "description": "Boende med särskild service för vuxna med missbruksproblem"
+  },
+  {
+    "code": "87301",
+    "description": "Vård och omsorg i särskilda boendeformer för äldre personer"
+  },
+  {
+    "code": "87302",
+    "description": "Vård och omsorg i särskilda boendeformer för personer med fysisk funktionsnedsättning"
+  },
+  {
+    "code": "87910",
+    "description": "Förmedling avseende vård och omsorg med boende"
+  },
+  {
+    "code": "87991",
+    "description": "Heldygnsvård med boende för barn och ungdomar med sociala problem"
+  },
+  {
+    "code": "87992",
+    "description": "Omsorg och sociala insatser i övriga boendeformer för vuxna"
+  },
+  {
+    "code": "88101",
+    "description": "Öppna sociala insatser för äldre personer"
+  },
+  {
+    "code": "88102",
+    "description": "Öppna sociala insatser för personer med funktionsnedsättning"
+  },
+  {
+    "code": "88910",
+    "description": "Dagbarnvård"
+  },
+  {
+    "code": "88991",
+    "description": "Öppna sociala insatser för barn och ungdomar med sociala problem"
+  },
+  {
+    "code": "88992",
+    "description": "Öppna sociala insatser för vuxna med missbruksproblem"
+  },
+  {
+    "code": "88993",
+    "description": "Övriga öppna sociala insatser för vuxna"
+  },
+  {
+    "code": "88994",
+    "description": "Humanitära insatser"
+  },
+  {
+    "code": "88995",
+    "description": "Drift av flyktingförläggning"
+  },
+  {
+    "code": "90110",
+    "description": "Litterärt skapande och musikkomposition"
+  },
+  {
+    "code": "90120",
+    "description": "Bildkonst"
+  },
+  {
+    "code": "90130",
+    "description": "Annat konstnärligt skapande"
+  },
+  {
+    "code": "90200",
+    "description": "Scenkonst"
+  },
+  {
+    "code": "90310",
+    "description": "Drift av teatrar, konserthus o.d."
+  },
+  {
+    "code": "90390",
+    "description": "Annan stödverksamhet avseende konstnärligt skapande och scenkonst"
+  },
+  {
+    "code": "91110",
+    "description": "Biblioteksverksamhet"
+  },
+  {
+    "code": "91120",
+    "description": "Arkivverksamhet"
+  },
+  {
+    "code": "91210",
+    "description": "Museiverksamhet och museisamlingar"
+  },
+  {
+    "code": "91220",
+    "description": "Vård av historiska minnesmärken och monument"
+  },
+  {
+    "code": "91300",
+    "description": "Bevarande, restaurering och annan stödverksamhet avseende kulturarv"
+  },
+  {
+    "code": "91410",
+    "description": "Drift av botaniska trädgårdar och djurparker"
+  },
+  {
+    "code": "91420",
+    "description": "Drift av naturreservat"
+  },
+  {
+    "code": "92000",
+    "description": "Spel- och vadhållningsverksamhet"
+  },
+  {
+    "code": "93111",
+    "description": "Drift av skidsportanläggningar"
+  },
+  {
+    "code": "93112",
+    "description": "Drift av golfbanor"
+  },
+  {
+    "code": "93113",
+    "description": "Drift av motorbanor"
+  },
+  {
+    "code": "93114",
+    "description": "Drift av trav- och galoppbanor"
+  },
+  {
+    "code": "93119",
+    "description": "Drift av sporthallar, idrottsplatser och andra sportanläggningar"
+  },
+  {
+    "code": "93120",
+    "description": "Sportklubbars och idrottsföreningars verksamhet"
+  },
+  {
+    "code": "93130",
+    "description": "Drift av gymanläggningar"
+  },
+  {
+    "code": "93191",
+    "description": "Tävling med hästar"
+  },
+  {
+    "code": "93199",
+    "description": "Annan sportverksamhet"
+  },
+  {
+    "code": "93210",
+    "description": "Nöjes- och temaparksverksamhet"
+  },
+  {
+    "code": "93290",
+    "description": "Övrig fritids- och nöjesverksamhet"
+  },
+  {
+    "code": "94111",
+    "description": "Intressebevakning inom branschorganisationer"
+  },
+  {
+    "code": "94112",
+    "description": "Intressebevakning inom arbetsgivarorganisationer"
+  },
+  {
+    "code": "94120",
+    "description": "Intressebevakning inom yrkesorganisationer"
+  },
+  {
+    "code": "94200",
+    "description": "Intressebevakning inom arbetstagarorganisationer"
+  },
+  {
+    "code": "94910",
+    "description": "Verksamhet i religiösa samfund"
+  },
+  {
+    "code": "94920",
+    "description": "Verksamhet i politiska organisationer"
+  },
+  {
+    "code": "94990",
+    "description": "Verksamhet i diverse övriga intresseorganisationer"
+  },
+  {
+    "code": "95101",
+    "description": "Reparation av datorer och kringutrustning"
+  },
+  {
+    "code": "95102",
+    "description": "Reparation av kommunikationsutrustning"
+  },
+  {
+    "code": "95210",
+    "description": "Reparation och underhåll av hemelektronik"
+  },
+  {
+    "code": "95220",
+    "description": "Reparation och underhåll av hushållsapparater samt av utrustning för hem och trädgård"
+  },
+  {
+    "code": "95230",
+    "description": "Reparation och underhåll av skodon och lädervaror"
+  },
+  {
+    "code": "95240",
+    "description": "Reparation och underhåll av möbler och heminredning"
+  },
+  {
+    "code": "95250",
+    "description": "Reparation och underhåll av ur och guldsmedsvaror"
+  },
+  {
+    "code": "95290",
+    "description": "Reparation och underhåll av övriga hushållsartiklar och varor för personligt bruk"
+  },
+  {
+    "code": "95311",
+    "description": "Allmän service och reparation av motorfordon utom motorcyklar"
+  },
+  {
+    "code": "95312",
+    "description": "Plåt-, lack- och glasreparationer på motorfordon utom motorcyklar"
+  },
+  {
+    "code": "95313",
+    "description": "Däckservice"
+  },
+  {
+    "code": "95320",
+    "description": "Reparation och underhåll av motorcyklar"
+  },
+  {
+    "code": "95400",
+    "description": "Förmedling avseende reparation och underhåll av datorer, hushållsartiklar och varor för personligt bruk samt motorfordon och motorcyklar"
+  },
+  {
+    "code": "96101",
+    "description": "Industri- och institutionstvätt"
+  },
+  {
+    "code": "96102",
+    "description": "Konsumenttvätt"
+  },
+  {
+    "code": "96210",
+    "description": "Frisörer och barberare"
+  },
+  {
+    "code": "96220",
+    "description": "Skönhetsvård och andra skönhetsbehandlingar"
+  },
+  {
+    "code": "96230",
+    "description": "Dagspa, bastu och ångbastu"
+  },
+  {
+    "code": "96300",
+    "description": "Begravningsverksamhet"
+  },
+  {
+    "code": "96400",
+    "description": "Förmedling avseende konsumenttjänster"
+  },
+  {
+    "code": "96910",
+    "description": "Tillhandahållande av konsumenttjänster i hemmet"
+  },
+  {
+    "code": "96990",
+    "description": "Diverse övriga konsumenttjänster"
+  },
+  {
+    "code": "97000",
+    "description": "Förvärvsarbete i hushåll"
+  },
+  {
+    "code": "98100",
+    "description": "Hushållens produktion av diverse varor för eget bruk"
+  },
+  {
+    "code": "98200",
+    "description": "Hushållens produktion av diverse tjänster för eget bruk"
+  },
+  {
+    "code": "99000",
+    "description": "Verksamhet vid internationella organisationer, utländska ambassader o.d."
+  }
+]
