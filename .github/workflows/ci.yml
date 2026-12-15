@@ -14,15 +14,18 @@ jobs:
 
     steps:
     - name: Checkout Repo
-      uses: actions/checkout@v2
+      uses: actions/checkout@v4
 
     - name: Setup Node.js
-      uses: actions/setup-node@v2
+      uses: actions/setup-node@v4
       with:
-        node-version: 18
+        node-version: 22
       
     - name: Install Dependencies
-      run: npm install
+      run: npm ci
+
+    - name: Build
+      run: npm run build
 
     - name: Run Tests
       run: npm run test
