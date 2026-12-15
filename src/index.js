@@ -26,9 +26,14 @@ function buildKeywordIndex(sniCodes) {
     return keywordIndex;
 }
 
-function getCatalog({ version = DEFAULT_VERSION } = {}) {
+function getCatalog(options) {
+    if (typeof options === 'string') {
+        throw new TypeError(`Pass the SNI version as an object: { version: '${options}' }`);
+    }
+
+    const { version = DEFAULT_VERSION } = options || {};
     if (!codesByVersion.has(version)) {
-        throw new Error(`Unknown SNI version: ${version}. Use one of: ${[...codesByVersion.keys()].join(', ')}`);
+        throw new Error(`Unknown SNI version: ${version}. Use one of the strings: ${[...codesByVersion.keys()].map(key => `'${key}'`).join(', ')}`);
     }
 
     if (!catalogs.has(version)) {
@@ -126,7 +131,13 @@ function autocomplete(keyword, options) {
 }
 
 // Wrap autocomplete with debounce
-const debouncedAutocomplete = debounce(autocomplete, 300);
+const scheduleAutocomplete = debounce(autocomplete, 300);
+
+function debouncedAutocomplete(keyword, options) {
+    // An error thrown inside the timer could not be caught by the caller
+    getCatalog(options);
+    scheduleAutocomplete(keyword, options);
+}
 
 module.exports = {
     validateSniCode,

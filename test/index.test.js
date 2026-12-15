@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { validateSniCode, searchSniCodes, getSniCodeDetails, autocomplete } = require('../src');
+const { validateSniCode, searchSniCodes, getSniCodeDetails, autocomplete, debouncedAutocomplete } = require('../src');
 const sniCodes2025 = require('../src/sni_codes_2025.json');
 
 test('validateSniCode - valid code', () => {
@@ -78,9 +78,16 @@ test('SNI 2025 - autocomplete uses the selected version', () => {
 });
 
 test('unknown SNI version throws', () => {
-  for (const fn of [validateSniCode, searchSniCodes, getSniCodeDetails, autocomplete]) {
+  for (const fn of [validateSniCode, searchSniCodes, getSniCodeDetails, autocomplete, debouncedAutocomplete]) {
     assert.throws(() => fn('62010', { version: '2002' }), /Unknown SNI version: 2002/);
+    assert.throws(() => fn('62010', { version: 2025 }), /Use one of the strings: '2007', '2025'/);
+    assert.throws(() => fn('62100', '2025'), TypeError);
   }
+});
+
+test('null options use the default version', () => {
+  assert.equal(validateSniCode('62010', null), true);
+  assert.equal(validateSniCode('62100', null), false);
 });
 
 test('functions still work as array callbacks', () => {

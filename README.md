@@ -52,7 +52,7 @@ searchSniCodes('dataprogrammering', { version: '2025' });
 autocomplete('dataprogrammering', { version: '2025' });
 ```
 
-SNI 2025 replaced SNI 2007 in December 2025. The same code can mean different things in the two versions, so make sure the version matches your data:
+SNI 2025 has applied since 8 December 2025, while official statistics move over gradually. The same code can mean different things in the two versions, so make sure the version matches your data:
 
 ```jsx
 getSniCodeDetails('20510').description; // 'Sprängämnestillverkning'
