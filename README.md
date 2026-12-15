@@ -10,6 +10,7 @@ The package also includes support for debounced autocomplete.
 
 ## Features
 
+- **SNI 2007 and SNI 2025**: Choose which version of the standard to use.
 - **Validate SNI Codes**: Easily check if an SNI code is valid.
 - **Fast Search**: Search through SNI codes using an optimized keyword index.
 - **Fuzzy Search**: When no exact match is found, Fuse.js provides a fuzzy search fallback.
@@ -37,6 +38,28 @@ const {
   debouncedAutocomplete
 } = require('sni-codes-utils');
 ```
+
+### Choose SNI Version
+
+All functions take an optional second argument with the SNI version, `'2007'` or `'2025'`. The default is `'2007'`.
+
+```jsx
+validateSniCode('62100', { version: '2025' }); // true
+getSniCodeDetails('62100', { version: '2025' });
+// { code: '62100', description: 'Dataprogrammering' }
+
+searchSniCodes('dataprogrammering', { version: '2025' });
+autocomplete('dataprogrammering', { version: '2025' });
+```
+
+SNI 2025 replaced SNI 2007 in December 2025. The same code can mean different things in the two versions, so make sure the version matches your data:
+
+```jsx
+getSniCodeDetails('20510').description; // 'Sprängämnestillverkning'
+getSniCodeDetails('20510', { version: '2025' }).description; // 'Tillverkning av flytande biobränslen'
+```
+
+The codes come from [Statistics Sweden (SCB)](https://www.scb.se/sni2025).
 
 ### Validate SNI Code
 

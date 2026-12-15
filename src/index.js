@@ -1,14 +1,19 @@
-const sniCodes = require('./sni_codes.json');
+const sniCodes2007 = require('./sni_codes.json');
+const sniCodes2025 = require('./sni_codes_2025.json');
 const createFuseInstance = require('./fuse');
 
-const fuse = createFuseInstance(sniCodes);
+const DEFAULT_VERSION = '2007';
 
-// Cache for search results
-const searchCache = new Map();
-const keywordIndex = new Map();
+const codesByVersion = new Map([
+    ['2007', sniCodes2007],
+    ['2025', sniCodes2025]
+]);
+
+const catalogs = new Map();
 
 // Build an index for faster keyword searches
-function buildKeywordIndex() {
+function buildKeywordIndex(sniCodes) {
+    const keywordIndex = new Map();
     sniCodes.forEach(sni => {
         const words = new Set(sni.description.toLowerCase().split(' '));
         words.forEach(word => {
@@ -18,28 +23,45 @@ function buildKeywordIndex() {
             keywordIndex.get(word).push(sni);
         });
     });
+    return keywordIndex;
 }
 
-// Initialize the keyword index
-buildKeywordIndex();
+function getCatalog({ version = DEFAULT_VERSION } = {}) {
+    if (!codesByVersion.has(version)) {
+        throw new Error(`Unknown SNI version: ${version}. Use one of: ${[...codesByVersion.keys()].join(', ')}`);
+    }
 
-function searchWithIndex(keyword) {
+    if (!catalogs.has(version)) {
+        const sniCodes = codesByVersion.get(version);
+        catalogs.set(version, {
+            sniCodes,
+            keywordIndex: buildKeywordIndex(sniCodes),
+            fuse: createFuseInstance(sniCodes),
+            searchCache: new Map()
+        });
+    }
+    return catalogs.get(version);
+}
+
+function searchWithIndex(keywordIndex, keyword) {
     const lowerKeyword = keyword.trim().toLowerCase();
     return keywordIndex.get(lowerKeyword) || [];
 }
 
-function validateSniCode(code) {
+function validateSniCode(code, options) {
     if (typeof code !== 'string') {
         throw new Error('SNI code must be a string');
     }
-    return sniCodes.some(sni => sni.code === code.trim());
+    return getCatalog(options).sniCodes.some(sni => sni.code === code.trim());
 }
 
 function calculateRelevance(score) {
     return ((1 - score) * 100).toFixed(2);
 }
 
-function searchSniCodes(keyword) {
+function searchSniCodes(keyword, options) {
+    const { keywordIndex, fuse, searchCache } = getCatalog(options);
+
     if (!keyword || typeof keyword !== 'string' || keyword.trim().length < 2) {
         return [];
     }
@@ -50,7 +72,7 @@ function searchSniCodes(keyword) {
         return searchCache.get(trimmedKeyword);
     }
 
-    const indexedResults = searchWithIndex(trimmedKeyword);
+    const indexedResults = searchWithIndex(keywordIndex, trimmedKeyword);
 
     if (indexedResults.length > 0) {
         const results = indexedResults.map(sni => ({
@@ -76,11 +98,11 @@ function searchSniCodes(keyword) {
     return results;
 }
 
-function getSniCodeDetails(code) {
+function getSniCodeDetails(code, options) {
     if (typeof code !== 'string') {
         throw new Error('SNI code must be a string');
     }
-    return sniCodes.find(sni => sni.code === code.trim()) || null;
+    return getCatalog(options).sniCodes.find(sni => sni.code === code.trim()) || null;
 }
 
 function debounce(func, delay) {
@@ -91,13 +113,15 @@ function debounce(func, delay) {
     };
 }
 
-function autocomplete(keyword) {
+function autocomplete(keyword, options) {
+    const { keywordIndex } = getCatalog(options);
+
     if (!keyword || typeof keyword !== 'string' || keyword.trim().length < 2) {
         return [];
     }
 
     const lowerKeyword = keyword.trim().toLowerCase();
-    const results = searchWithIndex(lowerKeyword).slice(0, 5);  // Limit suggestions to 5 items
+    const results = searchWithIndex(keywordIndex, lowerKeyword).slice(0, 5);  // Limit suggestions to 5 items
     return results.map(sni => sni.description);
 }
 

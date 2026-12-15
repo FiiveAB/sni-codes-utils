@@ -1,6 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { validateSniCode, searchSniCodes, getSniCodeDetails, autocomplete } = require('../src');
+const sniCodes2025 = require('../src/sni_codes_2025.json');
 
 test('validateSniCode - valid code', () => {
   assert.equal(validateSniCode('62010'), true, 'Should return true for a valid SNI code');
@@ -36,4 +37,52 @@ test('searchSniCodes - keywords matching Object.prototype members', () => {
 test('getSniCodeDetails - valid code', () => {
   const details = getSniCodeDetails('01131');
   assert.deepEqual(details, { code: '01131', description: 'Potatisodling' }, 'Should return correct details');
+});
+
+const SNI_2025 = { version: '2025' };
+
+test('SNI 2025 - data is complete and well-formed', () => {
+  const codes = sniCodes2025.map(sni => sni.code);
+  assert.equal(codes.length, 835);
+  assert.equal(new Set(codes).size, 835);
+  for (const { code, description } of sniCodes2025) {
+    assert.match(code, /^\d{5}$/);
+    assert.ok(description && description === description.trim(), `Bad description for ${code}`);
+  }
+});
+
+test('SNI 2025 - validates against the selected version', () => {
+  assert.equal(validateSniCode('62100', SNI_2025), true);
+  assert.equal(validateSniCode('62010', SNI_2025), false);
+  assert.equal(validateSniCode('62100'), false);
+  assert.equal(validateSniCode('62010', { version: '2007' }), true);
+});
+
+test('SNI 2025 - same code can have different meanings', () => {
+  assert.equal(getSniCodeDetails('20510').description, 'Sprängämnestillverkning');
+  assert.equal(getSniCodeDetails('20510', SNI_2025).description, 'Tillverkning av flytande biobränslen');
+  assert.equal(getSniCodeDetails('62010', SNI_2025), null);
+});
+
+test('SNI 2025 - search results are not shared between versions', () => {
+  for (const keyword of ['dataprogrammering', 'dataprogramering']) {
+    assert.equal(searchSniCodes(keyword)[0].code, '62010');
+    assert.equal(searchSniCodes(keyword, SNI_2025)[0].code, '62100');
+    assert.equal(searchSniCodes(keyword)[0].code, '62010');
+  }
+});
+
+test('SNI 2025 - autocomplete uses the selected version', () => {
+  assert.deepEqual(autocomplete('biobränslen'), []);
+  assert.deepEqual(autocomplete('biobränslen', SNI_2025), ['Tillverkning av flytande biobränslen']);
+});
+
+test('unknown SNI version throws', () => {
+  for (const fn of [validateSniCode, searchSniCodes, getSniCodeDetails, autocomplete]) {
+    assert.throws(() => fn('62010', { version: '2002' }), /Unknown SNI version: 2002/);
+  }
+});
+
+test('functions still work as array callbacks', () => {
+  assert.deepEqual(['62010', '99999'].map(validateSniCode), [true, false]);
 });
